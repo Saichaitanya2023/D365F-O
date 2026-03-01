@@ -1,0 +1,1662 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AXcelerate Power — Microsoft Dynamics 365 F&O Training | ₹8–25 LPA Careers</title>
+<meta name="description" content="India's most specialised Microsoft Dynamics 365 Finance & Operations training. Finance Functional & SCM Functional. Live D365 environment, 1-to-1 mentorship, 100% placement support. Join from anywhere.">
+<meta name="keywords" content="Microsoft Dynamics 365 training, D365 F&O course, Dynamics 365 Finance Functional, D365 SCM Functional, ERP training India, D365 certification, Microsoft ERP course, D365 consultant training, AXcelerate Power">
+<meta property="og:title" content="AXcelerate Power — D365 F&O Training | ₹8–25 LPA Careers">
+<meta property="og:description" content="Master Microsoft D365 Finance & Operations with live environment, mentorship & placement support. First 5 seats at ₹20,000.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Urbanist:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,400&family=Figtree:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+/* ═══════════════════════════════
+   WEBSITE TOKENS
+═══════════════════════════════ */
+:root {
+  --navy:    #060e24;
+  --navy2:   #0b1535;
+  --navy3:   #111e42;
+  --blue:    #1156f5;
+  --blue2:   #3b7bff;
+  --blue-pale:#edf2ff;
+  --blue-pale2:#dde8ff;
+  --amber:   #f59e0b;
+  --amber2:  #fbbf24;
+  --green:   #10b981;
+  --green-pale:#d1fae5;
+  --red:     #ef4444;
+  --ink:     #0a0f1e;
+  --ink2:    #1e2a4a;
+  --ink3:    #3d4f7c;
+  --muted:   #64748b;
+  --muted2:  #94a3b8;
+  --border:  #e2e8f2;
+  --border2: #cbd5e8;
+  --surface: #f8faff;
+  --white:   #ffffff;
+}
+
+*,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:'Urbanist',sans-serif;background:var(--white);color:var(--ink);overflow-x:hidden;-webkit-font-smoothing:antialiased}
+::-webkit-scrollbar{width:3px}::-webkit-scrollbar-thumb{background:var(--blue);border-radius:2px}
+a{text-decoration:none;color:inherit}
+button{font-family:'Urbanist',sans-serif;cursor:pointer}
+
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
+@keyframes ticker{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+@keyframes wapulse{0%{box-shadow:0 6px 24px rgba(37,211,102,.5),0 0 0 0 rgba(37,211,102,.3)}70%{box-shadow:0 6px 24px rgba(37,211,102,.5),0 0 0 12px rgba(37,211,102,0)}100%{box-shadow:0 6px 24px rgba(37,211,102,.5),0 0 0 0 rgba(37,211,102,0)}}
+@keyframes pdot{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.4;transform:scale(.7)}}
+
+.reveal{opacity:0;transform:translateY(30px);transition:opacity .7s ease,transform .7s ease}
+.reveal.show{opacity:1;transform:translateY(0)}
+.reveal-l{opacity:0;transform:translateX(-30px);transition:opacity .7s ease,transform .7s ease}
+.reveal-l.show{opacity:1;transform:translateX(0)}
+.reveal-r{opacity:0;transform:translateX(30px);transition:opacity .7s ease,transform .7s ease}
+.reveal-r.show{opacity:1;transform:translateX(0)}
+
+/* TOPBAR */
+.topbar{background:var(--blue);overflow:hidden;position:relative;z-index:600}
+.topbar-scroll{display:flex;animation:ticker 22s linear infinite;white-space:nowrap;padding:10px 0}
+.topbar-item{display:inline-flex;align-items:center;gap:8px;padding:0 36px;font-size:.78rem;font-weight:600;color:rgba(255,255,255,.9)}
+.topbar-item strong{color:var(--amber2)}
+.topbar-sep{color:rgba(255,255,255,.25)}
+
+/* NAV */
+nav#main-nav{position:sticky;top:0;z-index:500;background:rgba(255,255,255,.97);backdrop-filter:blur(20px);border-bottom:1px solid var(--border);transition:box-shadow .3s}
+nav#main-nav.scrolled{box-shadow:0 2px 20px rgba(6,14,36,.08)}
+.nav-wrap{max-width:1240px;margin:0 auto;padding:0 5%;height:68px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.brand{display:flex;align-items:center;gap:12px;flex-shrink:0}
+.brand-icon{width:42px;height:42px;background:var(--navy);border-radius:10px;display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.brand-name{font-size:1.05rem;font-weight:800;color:var(--navy)}
+.brand-name .ax{color:var(--blue)}
+.brand-sub{font-size:.6rem;font-weight:600;letter-spacing:2.5px;text-transform:uppercase;color:var(--muted2);margin-top:1px}
+.nav-links{display:flex;gap:28px;list-style:none}
+.nav-links a{font-size:.87rem;font-weight:600;color:var(--muted);transition:color .2s}
+.nav-links a:hover{color:var(--blue)}
+.nav-actions{display:flex;align-items:center;gap:12px;flex-shrink:0}
+.nav-phone{font-size:.87rem;font-weight:700;color:var(--ink2);white-space:nowrap;transition:color .2s}
+.nav-phone:hover{color:var(--blue)}
+.nav-cta{background:var(--blue);color:white;border:none;padding:10px 22px;border-radius:8px;font-size:.85rem;font-weight:700;white-space:nowrap;transition:all .2s}
+.nav-cta:hover{background:#0040d4;transform:translateY(-1px)}
+
+/* HERO */
+#hero{padding:86px 5% 96px;position:relative;overflow:hidden;background:var(--surface)}
+.hero-grid{position:absolute;inset:0;background-image:radial-gradient(circle,rgba(17,86,245,.06) 1px,transparent 1px);background-size:28px 28px;pointer-events:none}
+.hero-blob1{position:absolute;width:500px;height:500px;border-radius:50%;background:radial-gradient(circle,rgba(17,86,245,.12),transparent 65%);top:-150px;right:-100px;pointer-events:none}
+.hero-blob2{position:absolute;width:400px;height:400px;border-radius:50%;background:radial-gradient(circle,rgba(17,86,245,.07),transparent 65%);bottom:-80px;left:-80px;pointer-events:none}
+.hero-inner{max-width:1240px;margin:0 auto;display:grid;grid-template-columns:1fr 430px;gap:72px;align-items:center;position:relative;z-index:1}
+.hero-tag{display:inline-flex;align-items:center;gap:10px;background:var(--blue-pale);border:1px solid var(--blue-pale2);border-radius:99px;padding:7px 16px;margin-bottom:22px}
+.hero-tag-live{display:flex;align-items:center;gap:5px;font-size:.68rem;font-weight:800;letter-spacing:2px;text-transform:uppercase;color:var(--blue)}
+.live-dot{width:7px;height:7px;border-radius:50%;background:var(--green);animation:pdot 1.3s infinite;flex-shrink:0}
+.hero-tag-text{font-size:.78rem;font-weight:600;color:var(--muted);border-left:1px solid var(--border2);padding-left:10px}
+.hero-h1{font-size:clamp(2.6rem,4.5vw,4.2rem);font-weight:900;letter-spacing:-2px;color:var(--navy);line-height:1.06;margin-bottom:22px}
+.h1-blue{background:linear-gradient(135deg,var(--blue),#4f8fff);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+.h1-amber{background:linear-gradient(135deg,var(--amber),#ffd700);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+.hero-p{font-size:1.05rem;color:var(--muted);line-height:1.85;max-width:520px;margin-bottom:34px}
+.hero-p strong{color:var(--ink2)}
+.hero-btns{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:36px}
+.btn-hero-primary{display:inline-flex;align-items:center;gap:8px;background:var(--blue);color:white;border:none;padding:15px 28px;border-radius:10px;font-family:'Urbanist',sans-serif;font-size:.95rem;font-weight:800;box-shadow:0 6px 24px rgba(17,86,245,.35);transition:all .2s}
+.btn-hero-primary:hover{background:#0040d4;transform:translateY(-2px);box-shadow:0 10px 32px rgba(17,86,245,.45)}
+.btn-hero-ghost{display:inline-flex;align-items:center;gap:8px;background:white;color:var(--navy);border:2px solid var(--border);padding:13px 24px;border-radius:10px;font-family:'Urbanist',sans-serif;font-size:.95rem;font-weight:700;transition:all .2s}
+.btn-hero-ghost:hover{border-color:var(--navy);transform:translateY(-2px)}
+.hero-proof{display:flex;align-items:center;gap:20px;flex-wrap:wrap}
+.hp-chip{display:flex;align-items:center;gap:7px;font-size:.82rem;font-weight:600;color:var(--muted)}
+.hp-check{width:18px;height:18px;border-radius:5px;background:var(--green-pale);display:flex;align-items:center;justify-content:center;font-size:.6rem;color:var(--green);font-weight:900;flex-shrink:0}
+.hp-line{width:1px;height:14px;background:var(--border2)}
+
+/* HERO CARD */
+.hero-card{background:var(--navy);border-radius:22px;overflow:hidden;box-shadow:0 28px 80px rgba(6,14,36,.2),0 4px 20px rgba(6,14,36,.1);animation:float 5s ease-in-out infinite}
+.hc-head{background:linear-gradient(135deg,#0f1e42,#1a3270);padding:28px 28px 22px}
+.hc-head-label{font-size:.65rem;font-weight:700;letter-spacing:3px;text-transform:uppercase;color:rgba(255,255,255,.35);margin-bottom:8px}
+.hc-salary{font-size:3rem;font-weight:900;color:white;letter-spacing:-2px;line-height:1}
+.hc-salary-sub{font-size:.78rem;color:rgba(255,255,255,.35);margin-top:4px}
+.hc-live-badge{display:inline-flex;align-items:center;gap:7px;background:rgba(16,185,129,.15);border:1px solid rgba(16,185,129,.25);border-radius:99px;padding:5px 13px;margin-top:12px;font-size:.73rem;font-weight:600;color:#34d399}
+.hc-body{padding:22px 28px 28px}
+.hc-stats{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:18px}
+.hcs{background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.07);border-radius:10px;padding:14px 16px}
+.hcs-n{font-size:1.5rem;font-weight:900;color:white;letter-spacing:-1px;line-height:1}
+.hcs-l{font-size:.68rem;font-weight:600;color:rgba(255,255,255,.35);margin-top:3px}
+.seats-box{background:rgba(17,86,245,.12);border:1px solid rgba(17,86,245,.25);border-radius:12px;padding:14px 16px;margin-bottom:18px}
+.seats-top{display:flex;justify-content:space-between;align-items:center;margin-bottom:9px}
+.seats-label{font-size:.7rem;font-weight:700;color:rgba(255,255,255,.6);letter-spacing:.5px}
+.seats-num{font-size:.88rem;font-weight:800;color:var(--blue2)}
+.seats-bar{display:flex;gap:5px;margin-bottom:6px}
+.sb-seg{flex:1;height:6px;border-radius:99px;background:rgba(255,255,255,.1);transition:background .3s}
+.sb-seg.filled{background:var(--blue2)}
+.seats-caption{font-size:.68rem;color:rgba(255,255,255,.35)}
+.hc-price-block{display:flex;align-items:center;justify-content:space-between;margin-bottom:6px}
+.price-crossed{font-size:.82rem;color:rgba(255,255,255,.25);text-decoration:line-through}
+.price-main{font-size:2.4rem;font-weight:900;color:white;letter-spacing:-1.5px;line-height:1}
+.hc-price-badge{background:rgba(16,185,129,.2);border:1px solid rgba(16,185,129,.3);color:#34d399;font-size:.68rem;font-weight:800;padding:4px 10px;border-radius:6px}
+.hc-includes{display:flex;align-items:center;gap:8px;font-size:.69rem;color:rgba(255,255,255,.3);margin-bottom:16px;flex-wrap:wrap}
+.hc-includes .dot{width:3px;height:3px;border-radius:50%;background:rgba(255,255,255,.2)}
+.btn-hc{width:100%;padding:14px;border-radius:10px;border:none;background:var(--blue);color:white;font-family:'Urbanist',sans-serif;font-size:.92rem;font-weight:800;transition:all .2s}
+.btn-hc:hover{background:#0040d4;transform:translateY(-1px)}
+.hc-foot{text-align:center;font-size:.68rem;color:rgba(255,255,255,.2);margin-top:10px}
+
+/* COMPANIES */
+.companies{border-top:1px solid var(--border);border-bottom:1px solid var(--border);background:white;padding:16px 5%}
+.companies-inner{max-width:1240px;margin:0 auto;display:flex;align-items:center;gap:18px;flex-wrap:wrap}
+.companies-label{font-size:.67rem;font-weight:700;letter-spacing:3px;text-transform:uppercase;color:var(--muted2);flex-shrink:0;white-space:nowrap}
+.companies-list{display:flex;flex-wrap:wrap;gap:7px}
+.company-tag{padding:6px 14px;background:var(--surface);border:1px solid var(--border);border-radius:6px;font-size:.78rem;font-weight:700;color:var(--ink3);transition:all .2s}
+.company-tag:hover{border-color:var(--blue);color:var(--blue);background:var(--blue-pale)}
+
+/* SECTION BASE */
+.sec{padding:96px 5%}
+.sec-inner{max-width:1240px;margin:0 auto}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:.68rem;font-weight:700;letter-spacing:3px;text-transform:uppercase;color:var(--blue);margin-bottom:14px}
+.eyebrow::before{content:'';width:18px;height:2px;background:var(--blue);border-radius:1px}
+.eyebrow.white{color:rgba(255,255,255,.5)}
+.eyebrow.white::before{background:rgba(255,255,255,.3)}
+.sec-h2{font-size:clamp(2rem,3.5vw,3.2rem);font-weight:900;letter-spacing:-1.5px;color:var(--navy);line-height:1.1;margin-bottom:16px}
+.sec-h2 .blue{background:linear-gradient(135deg,var(--blue),#4f8fff);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+.sec-h2 .amber{background:linear-gradient(135deg,var(--amber),#ffd700);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+.sec-h2 .green{background:linear-gradient(135deg,var(--green),#34d399);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+.sec-h2.white{color:white}
+.sec-body{font-size:1rem;color:var(--muted);line-height:1.85;max-width:640px}
+.sec-body.white{color:rgba(255,255,255,.5)}
+
+/* PAIN */
+.pain-grid{display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:center}
+.pain-items{display:flex;flex-direction:column;gap:10px}
+.pain-item{display:flex;align-items:center;gap:12px;font-size:.9rem;font-weight:600;color:rgba(255,255,255,.55);padding:12px 16px;background:rgba(255,255,255,.03);border:1px solid rgba(255,255,255,.07);border-radius:10px}
+.pain-x{width:22px;height:22px;border-radius:6px;background:rgba(239,68,68,.15);color:#f87171;font-size:.7rem;font-weight:900;display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.solution-box{background:rgba(17,86,245,.15);border:1px solid rgba(17,86,245,.3);border-radius:18px;padding:32px;margin-top:28px}
+.sb-title{font-size:.72rem;font-weight:700;letter-spacing:3px;text-transform:uppercase;color:var(--blue2);margin-bottom:16px}
+.sb-items{display:flex;flex-direction:column;gap:10px}
+.sb-item{display:flex;align-items:center;gap:12px;font-size:.9rem;font-weight:600;color:rgba(255,255,255,.8)}
+.sb-chk{width:22px;height:22px;border-radius:6px;background:rgba(16,185,129,.2);border:1px solid rgba(16,185,129,.3);color:#34d399;font-size:.65rem;font-weight:900;display:flex;align-items:center;justify-content:center;flex-shrink:0}
+
+/* COURSES */
+.courses-hdr{text-align:center;margin-bottom:48px}
+.courses-hdr .eyebrow{justify-content:center}
+.courses-hdr .sec-body{margin:0 auto}
+.courses-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.course-card{background:white;border-radius:22px;overflow:hidden;border:1.5px solid var(--border);transition:border-color .25s,box-shadow .25s,transform .25s}
+.course-card:hover{border-color:var(--blue);box-shadow:0 16px 60px rgba(17,86,245,.1);transform:translateY(-4px)}
+.cc-banner{padding:36px 32px 28px}
+.cc-banner.fin{background:linear-gradient(135deg,var(--navy),#1a2f6e)}
+.cc-banner.scm{background:linear-gradient(135deg,#0a2010,#0d4525)}
+.cc-badge{display:inline-block;padding:5px 14px;border-radius:99px;font-size:.67rem;font-weight:800;letter-spacing:1.5px;text-transform:uppercase;color:white;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.15);margin-bottom:16px}
+.cc-icon{font-size:2.8rem;line-height:1;margin-bottom:12px}
+.cc-name{font-size:1.4rem;font-weight:900;color:white;letter-spacing:-.5px;margin-bottom:10px}
+.cc-desc{font-size:.87rem;color:rgba(255,255,255,.55);line-height:1.75}
+.cc-body{padding:28px 32px}
+.cc-mod-label{font-size:.65rem;font-weight:800;letter-spacing:3px;text-transform:uppercase;color:var(--muted2);margin-bottom:14px}
+.cc-mods{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:24px}
+.cc-mod{display:flex;align-items:center;gap:8px;font-size:.84rem;font-weight:600;color:var(--ink2)}
+.mod-bullet{width:6px;height:6px;border-radius:50%;background:var(--blue);flex-shrink:0}
+.cc-footer-pills{display:flex;gap:8px;flex-wrap:wrap}
+.cc-pill{padding:6px 14px;background:var(--surface);border:1px solid var(--border);border-radius:7px;font-size:.77rem;font-weight:700;color:var(--ink3)}
+
+/* ENVIRONMENT */
+.env-grid{display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:center}
+.env-visual{perspective:1000px}
+.env-screen{background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.1);border-radius:16px;padding:20px;transform:rotateY(-8deg) rotateX(4deg);box-shadow:0 24px 80px rgba(0,0,0,.3)}
+.env-bar{display:flex;gap:6px;margin-bottom:16px}
+.env-dot{width:11px;height:11px;border-radius:50%}
+.env-dot.r{background:#ff5f57}.env-dot.y{background:#ffbd2e}.env-dot.g{background:#28ca41}
+.env-modules{display:flex;flex-direction:column;gap:8px;margin-bottom:14px}
+.env-mod{display:flex;align-items:center;gap:12px;padding:10px 14px;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.07);border-radius:9px}
+.env-mod-icon{font-size:1.1rem}
+.env-mod-name{font-size:.85rem;font-weight:600;color:rgba(255,255,255,.7);flex:1}
+.env-mod-tag{font-size:.58rem;font-weight:800;letter-spacing:2px;text-transform:uppercase;color:var(--green);background:rgba(16,185,129,.1);border:1px solid rgba(16,185,129,.2);padding:3px 8px;border-radius:5px}
+.env-status{display:flex;align-items:center;gap:7px;font-size:.75rem;color:rgba(255,255,255,.35);font-weight:500}
+.status-dot{width:7px;height:7px;border-radius:50%;background:var(--green);animation:pdot 2s infinite}
+.env-feats{display:flex;flex-direction:column;gap:12px;margin-top:8px}
+.env-feat{display:flex;align-items:flex-start;gap:12px;font-size:.9rem;color:rgba(255,255,255,.6);font-weight:500;line-height:1.5}
+.ef-icon{width:28px;height:28px;border-radius:8px;background:rgba(17,86,245,.2);display:flex;align-items:center;justify-content:center;font-size:.85rem;flex-shrink:0;margin-top:1px}
+
+/* OFFERINGS */
+.off-hdr{text-align:center;margin-bottom:52px}
+.off-hdr .eyebrow{justify-content:center}
+.off-hdr .sec-body{margin:0 auto}
+.off-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.off-card{background:white;border-radius:18px;padding:28px 24px;border:1.5px solid var(--border);position:relative;overflow:hidden;transition:border-color .25s,transform .25s,box-shadow .25s}
+.off-card:hover{border-color:var(--blue);transform:translateY(-4px);box-shadow:0 14px 50px rgba(17,86,245,.09)}
+.off-num{position:absolute;top:14px;right:20px;font-size:3.5rem;font-weight:900;color:rgba(17,86,245,.05);letter-spacing:-2px;line-height:1}
+.off-icon{width:48px;height:48px;border-radius:12px;margin-bottom:16px;display:flex;align-items:center;justify-content:center;font-size:1.2rem}
+.i1{background:rgba(17,86,245,.1)}.i2{background:rgba(245,158,11,.1)}.i3{background:rgba(16,185,129,.1)}.i4{background:rgba(239,68,68,.08)}.i5{background:rgba(124,58,237,.1)}.i6{background:rgba(6,182,212,.1)}
+.off-title{font-size:1rem;font-weight:800;color:var(--ink);margin-bottom:9px}
+.off-body{font-size:.84rem;color:var(--muted);line-height:1.75}
+
+/* PRICING */
+.pricing-hdr{text-align:center;margin-bottom:48px}
+.pricing-hdr .eyebrow{justify-content:center}
+.pricing-hdr .sec-body{margin:0 auto}
+.compare-table{background:white;border-radius:16px;border:1.5px solid var(--border);overflow:hidden}
+.ct-head{display:grid;grid-template-columns:1fr 180px 180px;background:var(--surface);border-bottom:1.5px solid var(--border)}
+.cth{padding:14px 18px;font-size:.72rem;font-weight:800;letter-spacing:1.5px;text-transform:uppercase;color:var(--muted2)}
+.cth.highlight{background:var(--blue-pale);color:var(--blue)}
+.ct-row{display:grid;grid-template-columns:1fr 180px 180px;border-bottom:1px solid var(--border)}
+.ct-row:last-child{border-bottom:none}
+.ct-cell{padding:14px 18px;font-size:.87rem;color:var(--ink2);font-weight:500;display:flex;align-items:center}
+.ct-cell.center{justify-content:center}
+.ct-cell.highlight-col{background:rgba(17,86,245,.03)}
+.ct-yes{color:var(--green);font-size:1.1rem;font-weight:800}
+.ct-no{color:var(--red);font-size:1.1rem}
+.ct-text-blue{color:var(--blue);font-weight:800}
+.price-cards{display:flex;gap:20px;align-items:start}
+.price-card{background:white;border-radius:22px;padding:36px 32px;border:1.5px solid var(--border);flex:1;transition:border-color .25s,box-shadow .25s,transform .25s}
+.price-card:hover{border-color:var(--blue);box-shadow:0 12px 44px rgba(17,86,245,.1);transform:translateY(-4px)}
+.price-card.featured{border-color:var(--blue);box-shadow:0 12px 44px rgba(17,86,245,.12);position:relative}
+.featured-badge{position:absolute;top:-14px;left:50%;transform:translateX(-50%);background:var(--blue);color:white;font-size:.67rem;font-weight:800;letter-spacing:2px;text-transform:uppercase;padding:5px 16px;border-radius:99px;white-space:nowrap}
+.pc-plan{font-size:.78rem;font-weight:700;letter-spacing:.5px;color:var(--muted);margin-bottom:8px;text-transform:uppercase}
+.pc-old{font-size:.88rem;color:var(--red);text-decoration:line-through;margin-bottom:4px}
+.pc-price{font-size:3rem;font-weight:900;color:var(--navy);letter-spacing:-2px;line-height:1;margin-bottom:4px}
+.pc-save{font-size:.78rem;font-weight:700;color:var(--green);margin-bottom:24px}
+.pc-divider{height:1px;background:var(--border);margin:20px 0}
+.pc-features{list-style:none;display:flex;flex-direction:column;gap:10px;margin-bottom:28px}
+.pc-feat{display:flex;align-items:center;gap:10px;font-size:.87rem;color:var(--ink2);font-weight:500}
+.pf-chk{width:20px;height:20px;border-radius:6px;display:flex;align-items:center;justify-content:center;font-size:.65rem;font-weight:900;flex-shrink:0}
+.pf-chk.y{background:var(--green-pale);color:var(--green)}
+.btn-pc{width:100%;padding:14px;border-radius:10px;font-family:'Urbanist',sans-serif;font-size:.95rem;font-weight:800;transition:all .2s}
+.btn-pc.outline{background:white;color:var(--navy);border:2px solid var(--border2)}
+.btn-pc.outline:hover{border-color:var(--navy)}
+.btn-pc.fill{background:var(--blue);color:white;border:none;box-shadow:0 4px 20px rgba(17,86,245,.35)}
+.btn-pc.fill:hover{background:#0040d4;transform:translateY(-1px)}
+.pricing-note{text-align:center;font-size:.85rem;color:var(--muted);margin-top:24px}
+
+/* STEPS */
+.how-hdr{text-align:center;margin-bottom:56px}
+.how-hdr .eyebrow{justify-content:center}
+.steps{display:grid;grid-template-columns:repeat(5,1fr);gap:0;position:relative}
+.steps::before{content:'';position:absolute;top:27px;left:calc(10% + 10px);right:calc(10% + 10px);height:1.5px;background:linear-gradient(90deg,var(--blue),var(--green));z-index:0}
+.step{text-align:center;padding:0 8px;position:relative;z-index:1}
+.step-circle{width:54px;height:54px;border-radius:50%;margin:0 auto 18px;display:flex;align-items:center;justify-content:center;font-size:1.25rem;border:3px solid white;box-shadow:0 4px 18px rgba(17,86,245,.15);transition:transform .25s}
+.step:hover .step-circle{transform:scale(1.1)}
+.sc1{background:linear-gradient(135deg,var(--navy),var(--navy3))}.sc2{background:linear-gradient(135deg,var(--blue),#60a5fa)}.sc3{background:linear-gradient(135deg,#0891b2,#22d3ee)}.sc4{background:linear-gradient(135deg,#7c3aed,#a78bfa)}.sc5{background:linear-gradient(135deg,var(--green),#34d399)}
+.step-title{font-size:.9rem;font-weight:800;color:var(--navy);margin-bottom:6px}
+.step-desc{font-size:.77rem;color:var(--muted);line-height:1.55}
+
+/* FOR */
+.for-hdr{text-align:center;margin-bottom:48px}
+.for-hdr .eyebrow{justify-content:center}
+.for-hdr .sec-body{margin:0 auto}
+.for-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.for-card{border-radius:16px;padding:28px 24px;border:1.5px solid var(--border);background:white;transition:border-color .25s,box-shadow .25s,transform .25s}
+.for-card:hover{border-color:var(--blue);box-shadow:0 12px 44px rgba(17,86,245,.09);transform:translateY(-4px)}
+.for-emoji{font-size:2.4rem;line-height:1;margin-bottom:14px}
+.for-title{font-size:.97rem;font-weight:800;color:var(--ink);margin-bottom:7px}
+.for-desc{font-size:.83rem;color:var(--muted);line-height:1.65}
+.for-tag{display:inline-block;margin-top:12px;padding:4px 12px;border-radius:6px;font-size:.67rem;font-weight:700;background:var(--blue-pale);color:var(--blue)}
+
+/* TESTIMONIALS */
+.testi-hdr{text-align:center;margin-bottom:52px}
+.testi-hdr .eyebrow{justify-content:center}
+.testi-hdr .sec-body{margin:0 auto}
+.testi-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.t-card{background:white;border-radius:18px;padding:32px;border:1.5px solid var(--border);display:flex;flex-direction:column;transition:border-color .25s,box-shadow .25s,transform .25s}
+.t-card:hover{border-color:var(--blue);box-shadow:0 16px 50px rgba(17,86,245,.09);transform:translateY(-4px)}
+.t-stars{display:flex;gap:3px;margin-bottom:14px}
+.star-sq{width:16px;height:16px;background:var(--amber);border-radius:4px;display:flex;align-items:center;justify-content:center;font-size:.55rem;color:white;font-weight:900}
+.t-quote{font-size:.88rem;color:var(--ink2);line-height:1.8;flex:1;margin-bottom:22px}
+.t-sep{height:1px;background:var(--border);margin-bottom:18px}
+.t-person{display:flex;align-items:center;gap:12px}
+.t-av{width:44px;height:44px;border-radius:50%;flex-shrink:0;display:flex;align-items:center;justify-content:center;font-size:.9rem;font-weight:900;color:white}
+.av-b{background:linear-gradient(135deg,var(--blue),#60a5fa)}.av-g{background:linear-gradient(135deg,var(--green),#34d399)}.av-a{background:linear-gradient(135deg,var(--amber),#ffd700)}
+.t-name{font-size:.9rem;font-weight:800;color:var(--ink)}
+.t-role{font-size:.75rem;color:var(--muted);margin-top:1px}
+.t-sal{display:inline-flex;align-items:center;gap:4px;margin-top:5px;background:var(--green-pale);color:var(--green);border:1px solid rgba(16,185,129,.2);padding:3px 9px;border-radius:6px;font-size:.7rem;font-weight:800}
+
+/* FAQ */
+.faq-inner{max-width:780px;margin:0 auto;padding:0 5%}
+.faq-hdr{text-align:center;margin-bottom:48px}
+.faq-hdr .eyebrow{justify-content:center}
+.faq-list{display:flex;flex-direction:column;gap:10px}
+.fq{border-radius:14px;border:1.5px solid var(--border);background:var(--surface);overflow:hidden;transition:border-color .2s}
+.fq.open{border-color:var(--blue);background:white}
+.fq-q{padding:20px 22px;display:flex;justify-content:space-between;align-items:center;gap:12px;cursor:pointer}
+.fq-q-text{font-size:.92rem;font-weight:700;color:var(--ink);line-height:1.4}
+.fq.open .fq-q-text{color:var(--blue)}
+.fq-icon{width:28px;height:28px;border-radius:8px;flex-shrink:0;background:var(--border);display:flex;align-items:center;justify-content:center;font-size:.9rem;color:var(--muted);transition:transform .3s,background .2s,color .2s}
+.fq.open .fq-icon{transform:rotate(45deg);background:var(--blue-pale);color:var(--blue)}
+.fq-a{max-height:0;overflow:hidden;transition:max-height .35s ease}
+.fq.open .fq-a{max-height:300px}
+.fq-a-text{padding:0 22px 20px;font-size:.87rem;color:var(--muted);line-height:1.85}
+
+/* CTA BAND */
+#cta{padding:0 5% 80px;background:white}
+.cta-band{max-width:1240px;margin:0 auto;background:var(--navy);border-radius:28px;overflow:hidden;display:grid;grid-template-columns:1fr 420px;position:relative;box-shadow:0 32px 80px rgba(6,14,36,.25)}
+.cta-band::before{content:'';position:absolute;top:-80px;left:40%;width:400px;height:400px;border-radius:50%;background:radial-gradient(circle,rgba(17,86,245,.2),transparent 65%);pointer-events:none}
+.cta-left{padding:60px;position:relative;z-index:1}
+.cta-eyebrow{font-size:.67rem;font-weight:700;letter-spacing:3px;text-transform:uppercase;color:rgba(255,255,255,.4);margin-bottom:14px;display:flex;align-items:center;gap:8px}
+.cta-eyebrow::before{content:'';width:14px;height:1px;background:rgba(255,255,255,.3)}
+.cta-h{font-size:clamp(1.8rem,3vw,2.8rem);font-weight:900;letter-spacing:-1.5px;color:white;line-height:1.08;margin-bottom:16px}
+.cta-h .amber{background:linear-gradient(135deg,var(--amber),#ffd700);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+.cta-p{font-size:.95rem;color:rgba(255,255,255,.5);line-height:1.8}
+.cta-right{background:rgba(255,255,255,.05);border-left:1px solid rgba(255,255,255,.07);padding:48px 40px;display:flex;flex-direction:column;justify-content:center;gap:14px}
+.cta-mini-label{font-size:.67rem;font-weight:700;letter-spacing:3px;text-transform:uppercase;color:rgba(255,255,255,.35);margin-bottom:4px}
+.cta-mini-seats{display:flex;gap:6px;margin-bottom:4px}
+.cms{flex:1;height:7px;border-radius:99px;background:rgba(255,255,255,.1)}
+.cms.t{background:var(--amber)}
+.cta-urgency{font-size:.78rem;font-weight:600;color:var(--amber2)}
+.cta-price-row{display:flex;align-items:center;gap:12px}
+.cta-price{font-size:2.6rem;font-weight:900;color:white;letter-spacing:-1.5px;line-height:1}
+.cta-price-old{font-size:.88rem;color:rgba(255,255,255,.3);text-decoration:line-through}
+.btn-cta-w{padding:16px;border-radius:12px;border:none;background:white;color:var(--blue);font-size:.95rem;font-weight:800;box-shadow:0 4px 18px rgba(0,0,0,.2);transition:transform .2s,box-shadow .2s;font-family:'Urbanist',sans-serif}
+.btn-cta-w:hover{transform:translateY(-2px);box-shadow:0 8px 26px rgba(0,0,0,.25)}
+.btn-cta-wa{padding:14px;border-radius:12px;border:none;background:#25D366;color:white;font-size:.9rem;font-weight:700;display:flex;align-items:center;justify-content:center;gap:8px;transition:opacity .2s,transform .2s;font-family:'Urbanist',sans-serif}
+.btn-cta-wa:hover{opacity:.9;transform:translateY(-2px)}
+
+/* CONTACT */
+#contact{background:var(--surface);padding:100px 5%}
+.contact-grid{display:grid;grid-template-columns:1fr 1.1fr;gap:72px;align-items:start;max-width:1240px;margin:0 auto}
+.contact-info h2{font-size:2.4rem;font-weight:900;color:var(--ink);letter-spacing:-1.5px;line-height:1.1;margin-bottom:14px}
+.contact-info h2 .blue{background:linear-gradient(135deg,var(--blue),#4f8fff);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+.contact-info p{font-size:.95rem;color:var(--muted);line-height:1.85;margin-bottom:28px}
+.ci-items{display:flex;flex-direction:column;gap:12px}
+.ci-item{display:flex;gap:14px;align-items:flex-start;padding:16px 18px;border-radius:12px;background:white;border:1.5px solid var(--border);transition:border-color .2s}
+.ci-item:hover{border-color:var(--blue)}
+.ci-icon{width:40px;height:40px;border-radius:10px;background:var(--blue-pale);display:flex;align-items:center;justify-content:center;font-size:1rem;flex-shrink:0}
+.ci-text h4{font-size:.68rem;font-weight:700;letter-spacing:2.5px;text-transform:uppercase;color:var(--muted2);margin-bottom:2px}
+.ci-text p{font-size:.87rem;color:var(--ink2);font-weight:500}
+.ci-text a{color:var(--blue);font-weight:700}
+.contact-form{background:white;border-radius:22px;padding:40px;border:1.5px solid var(--border);box-shadow:0 8px 40px rgba(17,86,245,.07)}
+.cf-title{font-size:1.3rem;font-weight:900;color:var(--ink);margin-bottom:24px;letter-spacing:-.4px}
+.form-row{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.fg{margin-bottom:14px}
+label{display:block;font-size:.67rem;font-weight:700;letter-spacing:2.5px;text-transform:uppercase;color:var(--ink3);margin-bottom:7px}
+input,select,textarea{width:100%;padding:12px 16px;border-radius:9px;border:1.5px solid var(--border);background:var(--surface);font-family:'Urbanist',sans-serif;font-size:.92rem;color:var(--ink);outline:none;transition:border-color .2s,background .2s,box-shadow .2s}
+input:focus,select:focus,textarea:focus{border-color:var(--blue);background:white;box-shadow:0 0 0 4px rgba(17,86,245,.08)}
+input::placeholder,textarea::placeholder{color:var(--muted2)}
+select option{background:white}
+textarea{resize:vertical;min-height:90px}
+.btn-submit{width:100%;padding:15px;border-radius:11px;border:none;background:var(--blue);color:white;font-family:'Urbanist',sans-serif;font-size:.97rem;font-weight:800;box-shadow:0 4px 20px rgba(17,86,245,.35);transition:all .2s}
+.btn-submit:hover{background:#0040d4;transform:translateY(-2px)}
+.cf-note{text-align:center;font-size:.71rem;color:var(--muted2);margin-top:10px}
+.form-sent{display:none;background:var(--green-pale);border:1px solid rgba(16,185,129,.3);border-radius:10px;padding:18px;text-align:center;font-size:.9rem;font-weight:600;color:var(--green);margin-top:14px}
+
+/* FOOTER */
+footer{background:var(--navy);padding:60px 5% 32px}
+.footer-inner{max-width:1240px;margin:0 auto}
+.ft{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:40px;padding-bottom:48px;border-bottom:1px solid rgba(255,255,255,.07)}
+.ft-brand-icon{width:38px;height:38px;background:rgba(255,255,255,.08);border-radius:10px;display:flex;align-items:center;justify-content:center;margin-bottom:14px}
+.ft-name{font-size:1rem;font-weight:800;color:white;margin-bottom:4px}
+.ft-name .ax{color:var(--blue2)}
+.ft-desc{font-size:.83rem;color:rgba(255,255,255,.35);line-height:1.75;max-width:260px}
+.fc h4{font-size:.65rem;font-weight:700;letter-spacing:3px;text-transform:uppercase;color:rgba(255,255,255,.28);margin-bottom:18px}
+.fc a{display:block;font-size:.83rem;color:rgba(255,255,255,.45);margin-bottom:10px;transition:color .2s}
+.fc a:hover{color:white}
+.fb{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;padding-top:28px}
+.fb-copy{font-size:.77rem;color:rgba(255,255,255,.2)}
+.fb-right{font-size:.71rem;color:rgba(255,255,255,.15)}
+
+/* WHATSAPP */
+.wa{position:fixed;bottom:26px;right:26px;z-index:600;width:56px;height:56px;border-radius:50%;background:#25D366;display:flex;align-items:center;justify-content:center;box-shadow:0 6px 24px rgba(37,211,102,.5);transition:transform .2s;animation:wapulse 2.5s infinite}
+.wa:hover{transform:scale(1.1)}
+.wa svg{width:28px;height:28px;fill:white}
+.wa-tip{position:absolute;right:66px;background:var(--navy);color:white;font-size:.73rem;font-weight:700;padding:8px 14px;border-radius:9px;white-space:nowrap;opacity:0;transform:translateX(5px);transition:all .2s;pointer-events:none;border:1px solid rgba(255,255,255,.08)}
+.wa:hover .wa-tip{opacity:1;transform:translateX(0)}
+
+/* RESPONSIVE */
+@media(max-width:1100px){.hero-inner,.pain-grid,.env-grid,.contact-grid{grid-template-columns:1fr;gap:48px}.hero-card{max-width:480px}.cta-band{grid-template-columns:1fr}.cta-right{border-left:none;border-top:1px solid rgba(255,255,255,.07)}.cta-left{padding:48px 40px 0}.cta-right{padding:36px 40px 48px}}
+@media(max-width:900px){.courses-grid,.for-grid,.testi-grid,.off-grid{grid-template-columns:1fr 1fr}.steps{grid-template-columns:1fr 1fr;gap:28px}.steps::before{display:none}.ct-head,.ct-row{grid-template-columns:1fr 160px}.ct-cell:last-child,.cth:last-child{display:none}.price-cards{flex-direction:column}.ft{grid-template-columns:1fr 1fr}.nav-links{display:none}}
+@media(max-width:600px){.courses-grid,.for-grid,.testi-grid,.off-grid,.ft,.price-cards{grid-template-columns:1fr}.hero-btns,.hero-proof{flex-direction:column;align-items:flex-start}.steps{grid-template-columns:1fr}.form-row{grid-template-columns:1fr}.companies-inner{flex-direction:column;align-items:flex-start}}
+
+/* ════════════════════════════════════════
+   ADMIN PANEL — OVERLAY SYSTEM
+   Access: Press Ctrl + Shift + A
+════════════════════════════════════════ */
+#admin-overlay{display:none;position:fixed;inset:0;z-index:9999;background:rgba(6,14,36,.6);backdrop-filter:blur(8px)}
+#admin-overlay.open{display:flex;align-items:stretch}
+
+/* Login */
+#admin-login{position:fixed;inset:0;z-index:10000;background:var(--navy);display:none;align-items:center;justify-content:center}
+#admin-login.show{display:flex}
+.al-box{width:420px;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.08);border-radius:20px;padding:48px;text-align:center}
+.al-logo{width:52px;height:52px;border-radius:13px;background:rgba(255,255,255,.07);display:flex;align-items:center;justify-content:center;margin:0 auto 18px;font-size:1.4rem}
+.al-title{font-size:1.4rem;font-weight:800;color:white;margin-bottom:4px}
+.al-sub{font-size:.82rem;color:rgba(255,255,255,.35);margin-bottom:28px}
+.al-input{width:100%;padding:12px 16px;border-radius:9px;border:1.5px solid rgba(255,255,255,.1);background:rgba(255,255,255,.06);color:white;font-size:.92rem;font-family:'Figtree',sans-serif;outline:none;margin-bottom:10px;transition:border-color .2s;-webkit-text-security:disc}
+.al-input:focus{border-color:var(--blue2)}
+.al-input::placeholder{color:rgba(255,255,255,.3)}
+.al-btn{width:100%;padding:13px;border:none;border-radius:9px;background:var(--blue);color:white;font-size:.95rem;font-weight:800;font-family:'Figtree',sans-serif;cursor:pointer;transition:background .2s}
+.al-btn:hover{background:#0040d4}
+.al-err{color:#f87171;font-size:.8rem;margin-top:8px;display:none}
+.al-hint{font-size:.72rem;color:rgba(255,255,255,.18);margin-top:14px}
+
+/* Admin shell */
+#admin-shell{display:flex;flex:1;overflow:hidden;font-family:'Figtree',sans-serif}
+.adm-sb{width:240px;background:#0d1730;flex-shrink:0;overflow-y:auto;padding:12px 0}
+.adm-sb::-webkit-scrollbar{width:3px}
+.adm-sb::-webkit-scrollbar-thumb{background:rgba(255,255,255,.1)}
+.adm-logo{display:flex;align-items:center;gap:10px;padding:16px 18px 20px;border-bottom:1px solid rgba(255,255,255,.06);margin-bottom:8px}
+.adm-logo-ico{width:32px;height:32px;border-radius:8px;background:var(--blue);display:flex;align-items:center;justify-content:center;font-size:.9rem;flex-shrink:0}
+.adm-logo-tx{font-size:.85rem;font-weight:800;color:white}
+.adm-logo-tx span{color:rgba(255,255,255,.4);font-size:.68rem;font-weight:500;display:block}
+.as-lbl{font-size:.58rem;font-weight:800;letter-spacing:3px;text-transform:uppercase;color:rgba(255,255,255,.2);padding:10px 18px 4px;display:block}
+.as-item{display:flex;align-items:center;gap:8px;padding:9px 18px;cursor:pointer;font-size:.83rem;font-weight:600;color:rgba(255,255,255,.4);border-left:3px solid transparent;transition:all .15s}
+.as-item:hover{color:rgba(255,255,255,.8);background:rgba(255,255,255,.04)}
+.as-item.act{color:white;background:rgba(17,86,245,.15);border-left-color:var(--blue2)}
+.as-icon{font-size:.9rem;width:18px;text-align:center;flex-shrink:0}
+.as-div{height:1px;background:rgba(255,255,255,.06);margin:8px 0}
+.adm-main{flex:1;overflow-y:auto;background:#f4f7fc}
+.adm-main::-webkit-scrollbar{width:4px}
+.adm-main::-webkit-scrollbar-thumb{background:#cbd5e8}
+
+/* Admin header */
+.adm-hdr{background:white;padding:18px 28px;border-bottom:1px solid #e2e8f2;display:flex;align-items:center;justify-content:space-between;position:sticky;top:0;z-index:50}
+.ah-info h2{font-size:1.1rem;font-weight:800;color:#0a0f1e}
+.ah-info p{font-size:.78rem;color:#94a3b8;margin-top:2px}
+.adm-hdr-btns{display:flex;gap:8px}
+.btn-asave{padding:9px 20px;border-radius:8px;border:none;background:#0a0f1e;color:white;font-size:.83rem;font-weight:700;cursor:pointer;transition:all .2s;display:flex;align-items:center;gap:6px;font-family:'Figtree',sans-serif}
+.btn-asave:hover{background:#1e2a4a;transform:translateY(-1px)}
+.btn-aclose{padding:9px 16px;border-radius:8px;border:1.5px solid #e2e8f2;background:white;color:#64748b;font-size:.83rem;font-weight:600;cursor:pointer;transition:all .2s;font-family:'Figtree',sans-serif}
+.btn-aclose:hover{border-color:#0a0f1e;color:#0a0f1e}
+
+/* Admin panels */
+.adm-panel{display:none;padding:24px 28px}
+.adm-panel.act{display:block}
+.ac{background:white;border-radius:12px;border:1.5px solid #e2e8f2;margin-bottom:16px;overflow:hidden}
+.ac-hd{padding:16px 20px;border-bottom:1px solid #e2e8f2;display:flex;align-items:center;gap:9px}
+.ac-ic{font-size:1rem}
+.ac-nm{font-size:.9rem;font-weight:800;color:#0a0f1e}
+.ac-sub{font-size:.76rem;color:#94a3b8;margin-left:auto}
+.ac-bd{padding:20px}
+.ag{margin-bottom:14px}
+.ag:last-child{margin-bottom:0}
+.ag lbl,.ag label{display:block;font-size:.62rem;font-weight:800;letter-spacing:2px;text-transform:uppercase;color:#3d4f7c;margin-bottom:6px}
+.ag-hint{font-size:.7rem;color:#94a3b8;margin-bottom:5px;display:block}
+.ai,.asel,.ata{width:100%;padding:10px 13px;border-radius:8px;border:1.5px solid #e2e8f2;background:#f8faff;font-size:.88rem;color:#0a0f1e;outline:none;transition:all .2s;font-family:'Figtree',sans-serif}
+.ai:focus,.asel:focus,.ata:focus{border-color:#1156f5;background:white;box-shadow:0 0 0 3px rgba(17,86,245,.07)}
+.ata{resize:vertical;min-height:80px;line-height:1.6}
+.ag-row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.ag-row-3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:12px}
+
+/* Seat preview */
+.seat-preview-bar{display:flex;gap:5px;margin-top:8px}
+.spb{flex:1;height:7px;border-radius:99px;background:#e2e8f2;transition:background .3s}
+.spb.on{background:var(--blue)}
+.seat-preview-cap{font-size:.76rem;color:#64748b;margin-top:6px}
+
+/* Toast */
+.adm-toast{position:fixed;bottom:24px;left:50%;transform:translateX(-50%) translateY(80px);z-index:10001;background:#0a0f1e;color:white;padding:12px 22px;border-radius:10px;font-size:.86rem;font-weight:600;font-family:'Figtree',sans-serif;box-shadow:0 8px 32px rgba(0,0,0,.25);opacity:0;transition:all .3s;white-space:nowrap;pointer-events:none;border:1px solid rgba(255,255,255,.07)}
+.adm-toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
+
+/* Kbd hint */
+#admin-hint{position:fixed;bottom:26px;left:26px;z-index:599;background:rgba(6,14,36,.7);color:rgba(255,255,255,.4);font-size:.68rem;font-family:'Figtree',sans-serif;padding:6px 12px;border-radius:7px;border:1px solid rgba(255,255,255,.08);pointer-events:none;display:none}
+</style>
+</head>
+<body>
+
+<!-- WHATSAPP FLOAT -->
+<a class="wa" id="wa-btn" href="https://wa.me/917337270448?text=Hi!%20I%20want%20to%20enroll%20in%20D365%20F%26O%20Training%20at%20AXcelerate%20Power" target="_blank">
+  <div class="wa-tip">💬 Chat on WhatsApp</div>
+  <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347"/></svg>
+</a>
+
+<!-- TOPBAR -->
+<div class="topbar">
+  <div class="topbar-scroll" id="ticker-scroll">
+    <span class="topbar-item" id="t1">🔥 <strong>Early Access:</strong> First 5 seats at ₹20,000 — Only <strong id="tb-n">2 seats left</strong></span>
+    <span class="topbar-sep">·</span>
+    <span class="topbar-item" id="t2">💼 D365 Consultants earn <strong>₹8–25 LPA</strong></span>
+    <span class="topbar-sep">·</span>
+    <span class="topbar-item" id="t3">⚡ Live Microsoft D365 environment <strong>included in price</strong></span>
+    <span class="topbar-sep">·</span>
+    <span class="topbar-item" id="t4">🌍 100% Online — <strong>Join from anywhere in the world</strong></span>
+    <span class="topbar-sep">·</span>
+    <span class="topbar-item" id="t5">📞 Call Now: <strong id="phone-topbar">+91 73372 70448</strong></span>
+    <span class="topbar-sep">·</span>
+    <span class="topbar-item">🔥 <strong>Early Access:</strong> First 5 seats at ₹20,000 — Only <strong>2 seats left</strong></span>
+    <span class="topbar-sep">·</span>
+    <span class="topbar-item">💼 D365 Consultants earn <strong>₹8–25 LPA</strong></span>
+    <span class="topbar-sep">·</span>
+    <span class="topbar-item">⚡ Live Microsoft D365 environment <strong>included in price</strong></span>
+    <span class="topbar-sep">·</span>
+    <span class="topbar-item">🌍 100% Online — <strong>Join from anywhere in the world</strong></span>
+    <span class="topbar-sep">·</span>
+    <span class="topbar-item">📞 Call Now: <strong>+91 73372 70448</strong></span>
+    <span class="topbar-sep">·</span>
+  </div>
+</div>
+
+<!-- NAV -->
+<nav id="main-nav">
+  <div class="nav-wrap">
+    <a href="#hero" class="brand">
+      <div class="brand-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M12 2L4.5 19.5H9.5L12 13.5L14.5 19.5H19.5L12 2Z" fill="white"/><path d="M7 16H17" stroke="white" stroke-width="1.8" stroke-linecap="round" opacity=".5"/><circle cx="18.5" cy="5.5" r="2.5" fill="#f59e0b"/></svg></div>
+      <div class="brand-text">
+        <div class="brand-name"><span class="ax">AX</span>celerate Power</div>
+        <div class="brand-sub">D365 F&amp;O Training</div>
+      </div>
+    </a>
+    <ul class="nav-links">
+      <li><a href="#courses">Courses</a></li>
+      <li><a href="#environment">Why Different</a></li>
+      <li><a href="#pricing">Pricing</a></li>
+      <li><a href="#testi">Reviews</a></li>
+      <li><a href="#faq">FAQ</a></li>
+    </ul>
+    <div class="nav-actions">
+      <a href="tel:+917337270448" class="nav-phone" id="phone-nav">📞 <span id="phone-nav-num">73372 70448</span></a>
+      <button class="nav-cta" onclick="scroll_to('contact')">Enroll Now</button>
+    </div>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section id="hero">
+  <div class="hero-grid"></div>
+  <div class="hero-blob1"></div><div class="hero-blob2"></div>
+  <div class="hero-inner">
+    <div>
+      <div class="hero-tag">
+        <div class="hero-tag-live"><div class="live-dot"></div>ENROLLING NOW</div>
+        <span class="hero-tag-text">New batch — Limited seats remaining</span>
+      </div>
+      <h1 class="hero-h1">
+        <span id="hero-l1">The Career That Pays</span><br>
+        <span class="h1-blue" id="hero-l2">₹8 Lakh to ₹25 Lakh</span><br>
+        Is One <span class="h1-amber" id="hero-l3">Call Away.</span>
+      </h1>
+      <p class="hero-p" id="hero-desc">Master <strong>Microsoft Dynamics 365 Finance &amp; Operations</strong> — the world's most in-demand ERP. Train on a <strong>real live D365 environment</strong>, learn through actual business scenarios, and get placed with <strong>100% support</strong>. All online. All from home.</p>
+      <div class="hero-btns">
+        <a href="tel:+917337270448" class="btn-hero-primary" id="btn-call">📞 Call: <span id="phone-hero">73372 70448</span></a>
+        <a href="#contact" class="btn-hero-ghost">🎯 Book a Free Demo</a>
+      </div>
+      <div class="hero-proof">
+        <div class="hp-chip"><div class="hp-check">✓</div>Real D365 Environment</div>
+        <div class="hp-line"></div>
+        <div class="hp-chip"><div class="hp-check">✓</div>1-to-1 Mentorship</div>
+        <div class="hp-line"></div>
+        <div class="hp-chip"><div class="hp-check">✓</div>100% Placement Support</div>
+        <div class="hp-line"></div>
+        <div class="hp-chip"><div class="hp-check">✓</div>Join From Any Country</div>
+      </div>
+    </div>
+    <div>
+      <div class="hero-card">
+        <div class="hc-head">
+          <div class="hc-head-label">D365 Consultant Salary</div>
+          <div class="hc-salary" id="hero-salary">₹8L – ₹25L</div>
+          <div class="hc-salary-sub">Per Year · India, UAE, UK, USA &amp; Global</div>
+          <div class="hc-live-badge"><div class="live-dot"></div><span>500+ D365 jobs open right now</span></div>
+        </div>
+        <div class="hc-body">
+          <div class="hc-stats">
+            <div class="hcs"><div class="hcs-n" id="stat-placement">98%</div><div class="hcs-l">Placement Rate</div></div>
+            <div class="hcs"><div class="hcs-n">1:1</div><div class="hcs-l">Mentorship</div></div>
+            <div class="hcs"><div class="hcs-n" id="stat-time">6 Wks</div><div class="hcs-l">Avg. Time to Job</div></div>
+            <div class="hcs"><div class="hcs-n" id="stat-jobs">500+</div><div class="hcs-l">D365 Jobs Now</div></div>
+          </div>
+          <div class="seats-box">
+            <div class="seats-top">
+              <div class="seats-label">🔥 Early Access Seats</div>
+              <div class="seats-num" id="hero-seats-count">2 of 5 left</div>
+            </div>
+            <div class="seats-bar" id="hero-seats-bar">
+              <div class="sb-seg filled"></div><div class="sb-seg filled"></div><div class="sb-seg filled"></div>
+              <div class="sb-seg"></div><div class="sb-seg"></div>
+            </div>
+            <div class="seats-caption" id="hero-seats-cap">3 seats filled · 2 early access seats remaining at ₹20,000</div>
+          </div>
+          <div class="hc-price-block">
+            <div>
+              <div class="price-crossed">Standard: <span id="hero-std-price">₹22,000</span></div>
+              <div class="price-main" id="hero-early-price">₹20,000</div>
+            </div>
+            <div class="hc-price-badge" id="hero-save-badge">Save ₹2,000</div>
+          </div>
+          <div class="hc-includes"><span>Live D365 env. included</span><div class="dot"></div><span>EMI available</span><div class="dot"></div><span>No hidden fees</span></div>
+          <button class="btn-hc" onclick="scroll_to('contact')">🚀 Claim My Early Access Seat</button>
+          <div class="hc-foot">First 5 seats only · Price goes to <span id="hero-foot-std">₹22,000</span> after</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- COMPANIES -->
+<div class="companies">
+  <div class="companies-inner">
+    <div class="companies-label">Our Students Work At</div>
+    <div class="companies-list" id="companies-list">
+      <div class="company-tag">Accenture</div><div class="company-tag">EY</div>
+      <div class="company-tag">Deloitte</div><div class="company-tag">Infosys</div>
+      <div class="company-tag">TCS</div><div class="company-tag">Wipro</div>
+      <div class="company-tag">HCL</div><div class="company-tag">Capgemini</div>
+      <div class="company-tag">Microsoft Partners</div>
+    </div>
+  </div>
+</div>
+
+<!-- PAIN -->
+<section id="pain" class="sec" style="background:var(--navy);">
+  <div class="sec-inner">
+    <div class="pain-grid">
+      <div class="reveal-l">
+        <div class="eyebrow white">The Real Problem</div>
+        <h2 class="sec-h2 white">Are You Doing Everything Right <span class="amber">But Still Not Getting Hired?</span></h2>
+        <p class="sec-body white" style="margin-bottom:28px;">You have the finance or supply chain knowledge. You apply to good companies. But without ERP experience on your resume — specifically D365 — you're invisible to recruiters.</p>
+        <div class="pain-items">
+          <div class="pain-item"><div class="pain-x">✗</div>Sending CVs but getting no interview calls</div>
+          <div class="pain-item"><div class="pain-x">✗</div>Interviews that go nowhere because of "no ERP experience"</div>
+          <div class="pain-item"><div class="pain-x">✗</div>Watching less-qualified colleagues get promoted over you</div>
+          <div class="pain-item"><div class="pain-x">✗</div>Taking courses that give certificates but zero placement support</div>
+        </div>
+      </div>
+      <div class="reveal-r">
+        <div class="solution-box">
+          <div class="sb-title">The AXcelerate Power Solution</div>
+          <div class="sb-items">
+            <div class="sb-item"><div class="sb-chk">✓</div>Hands-on D365 training in a real live environment</div>
+            <div class="sb-item"><div class="sb-chk">✓</div>Scenario-based classes that match real interview questions</div>
+            <div class="sb-item"><div class="sb-chk">✓</div>Multiple mock interview rounds until you're 100% ready</div>
+            <div class="sb-item"><div class="sb-chk">✓</div>1-to-1 mentorship tracking your personal progress weekly</div>
+            <div class="sb-item"><div class="sb-chk">✓</div>Placement support until your offer letter is signed</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- COURSES -->
+<section id="courses" class="sec">
+  <div class="sec-inner">
+    <div class="courses-hdr">
+      <div class="eyebrow">Our Specialisations</div>
+      <h2 class="sec-h2">Two Deep Tracks. <span class="blue">One Clear Outcome.</span></h2>
+      <p class="sec-body">We go extremely deep on exactly two courses — the two tracks that get D365 professionals hired faster than any other certification in the market today.</p>
+    </div>
+    <div class="courses-grid">
+      <div class="course-card reveal">
+        <div class="cc-banner fin">
+          <div class="cc-badge">💰 Finance Functional</div>
+          <div class="cc-icon">📊</div>
+          <div class="cc-name" id="fin-name">D365 F&amp;O — Finance Functional</div>
+          <p class="cc-desc" id="fin-desc">Learn how global enterprises manage their complete financial operations in Microsoft D365 — accounts, invoices, tax, budgets, reports and period-close — just like a real consultant on a live project.</p>
+        </div>
+        <div class="cc-body">
+          <div class="cc-mod-label">Core Modules Covered</div>
+          <div class="cc-mods">
+            <div class="cc-mod"><div class="mod-bullet"></div>General Ledger</div>
+            <div class="cc-mod"><div class="mod-bullet"></div>Accounts Payable</div>
+            <div class="cc-mod"><div class="mod-bullet"></div>Accounts Receivable</div>
+            <div class="cc-mod"><div class="mod-bullet"></div>Fixed Assets</div>
+            <div class="cc-mod"><div class="mod-bullet"></div>Cash &amp; Bank Management</div>
+            <div class="cc-mod"><div class="mod-bullet"></div>Budgeting &amp; Forecasting</div>
+            <div class="cc-mod"><div class="mod-bullet"></div>Financial Reporting</div>
+            <div class="cc-mod"><div class="mod-bullet"></div>Tax Configuration (GST/VAT)</div>
+          </div>
+          <div class="cc-footer-pills">
+            <div class="cc-pill">⏱ <span id="fin-dur">3–4 Months</span></div>
+            <div class="cc-pill">💻 Live D365 Environment</div>
+            <div class="cc-pill">🌐 100% Online</div>
+          </div>
+        </div>
+      </div>
+      <div class="course-card reveal">
+        <div class="cc-banner scm">
+          <div class="cc-badge">📦 SCM Functional</div>
+          <div class="cc-icon">🔗</div>
+          <div class="cc-name" id="scm-name">D365 F&amp;O — SCM Functional</div>
+          <p class="cc-desc" id="scm-desc">Master how global companies manage their supply chain end-to-end in Microsoft D365 — procurement, inventory, warehouse, production and delivery — exactly as in a real client implementation.</p>
+        </div>
+        <div class="cc-body">
+          <div class="cc-mod-label">Core Modules Covered</div>
+          <div class="cc-mods">
+            <div class="cc-mod"><div class="mod-bullet"></div>Procurement &amp; Sourcing</div>
+            <div class="cc-mod"><div class="mod-bullet"></div>Inventory Management</div>
+            <div class="cc-mod"><div class="mod-bullet"></div>Warehouse (WMS)</div>
+            <div class="cc-mod"><div class="mod-bullet"></div>Sales &amp; Order Management</div>
+            <div class="cc-mod"><div class="mod-bullet"></div>Production Control</div>
+            <div class="cc-mod"><div class="mod-bullet"></div>Master Planning (MRP)</div>
+            <div class="cc-mod"><div class="mod-bullet"></div>Trade Agreements</div>
+            <div class="cc-mod"><div class="mod-bullet"></div>End-to-End SCM Scenarios</div>
+          </div>
+          <div class="cc-footer-pills">
+            <div class="cc-pill">⏱ <span id="scm-dur">3–4 Months</span></div>
+            <div class="cc-pill">💻 Live D365 Environment</div>
+            <div class="cc-pill">🌐 100% Online</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ENVIRONMENT -->
+<section id="environment" class="sec" style="background:var(--navy);">
+  <div class="sec-inner">
+    <div class="env-grid">
+      <div class="reveal-l">
+        <div class="env-visual">
+          <div class="env-screen">
+            <div class="env-bar"><div class="env-dot r"></div><div class="env-dot y"></div><div class="env-dot g"></div></div>
+            <div class="env-modules">
+              <div class="env-mod"><div class="env-mod-icon">📊</div><div class="env-mod-name">General Ledger</div><div class="env-mod-tag">LIVE ACCESS</div></div>
+              <div class="env-mod"><div class="env-mod-icon">💳</div><div class="env-mod-name">Accounts Payable</div><div class="env-mod-tag">LIVE ACCESS</div></div>
+              <div class="env-mod"><div class="env-mod-icon">🏭</div><div class="env-mod-name">Inventory Control</div><div class="env-mod-tag">LIVE ACCESS</div></div>
+              <div class="env-mod"><div class="env-mod-icon">📦</div><div class="env-mod-name">Warehouse Mgmt</div><div class="env-mod-tag">LIVE ACCESS</div></div>
+            </div>
+            <div class="env-status"><div class="status-dot"></div>Connected to live Microsoft D365 F&amp;O environment</div>
+          </div>
+        </div>
+      </div>
+      <div class="reveal-r">
+        <div class="eyebrow white">The Biggest Differentiator</div>
+        <h2 class="sec-h2 white">You Don't Just <em>Learn</em> D365. You <span style="background:linear-gradient(135deg,#4f8fff,#00d4ff);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;">Live Inside It.</span></h2>
+        <p class="sec-body white" style="margin-bottom:32px;">Every other D365 course shows screenshots and PDFs. We give you direct access to a real, running Microsoft Dynamics 365 F&amp;O environment — the same system actual companies use — and you do the work yourself.</p>
+        <div class="env-feats">
+          <div class="env-feat"><div class="ef-icon">⚡</div>Process real invoices, run real reports, configure real modules</div>
+          <div class="env-feat"><div class="ef-icon">🔄</div>Business data updated to match real client situations</div>
+          <div class="env-feat"><div class="ef-icon">📱</div>Access from any laptop — from any country</div>
+          <div class="env-feat"><div class="ef-icon">🕐</div>Available throughout your full course duration</div>
+          <div class="env-feat"><div class="ef-icon">🎯</div>This is why our students nail interviews — they've done it for real</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- OFFERINGS -->
+<section id="offerings" class="sec">
+  <div class="sec-inner">
+    <div class="off-hdr">
+      <div class="eyebrow">Complete Package</div>
+      <h2 class="sec-h2">Everything to Get You Hired. <span class="blue">Included.</span></h2>
+      <p class="sec-body">Not just training. A complete career launch system — from Day 1 to your offer letter.</p>
+    </div>
+    <div class="off-grid">
+      <div class="off-card reveal"><div class="off-num">01</div><div class="off-icon i1">💻</div><div class="off-title">Real Live D365 Environment</div><p class="off-body">Practice on the actual Microsoft Dynamics 365 system companies use. Not a demo. Not a video. You work inside the real thing — the single biggest advantage we give you.</p></div>
+      <div class="off-card reveal"><div class="off-num">02</div><div class="off-icon i2">🎯</div><div class="off-title">Scenario-Based Learning</div><p class="off-body">Every class is built around real business situations. These exact scenarios are what interviewers will test you on in real interviews.</p></div>
+      <div class="off-card reveal"><div class="off-num">03</div><div class="off-icon i3">🎤</div><div class="off-title">Mock Interview Rounds</div><p class="off-body">Multiple practice interview sessions using actual D365 questions asked by top companies. Walk in having already answered these questions 10+ times.</p></div>
+      <div class="off-card reveal"><div class="off-num">04</div><div class="off-icon i4">📝</div><div class="off-title">Interview Preparation Kit</div><p class="off-body">D365-tailored resume, LinkedIn profile review, top 100 interview Q&amp;A with model answers, and a job-application strategy that's working right now.</p></div>
+      <div class="off-card reveal"><div class="off-num">05</div><div class="off-icon i5">💼</div><div class="off-title">100% Placement Guidance</div><p class="off-body">We connect you to our recruiter network, share D365 job openings the moment they appear, and guide every step of your hiring process. We don't stop until you're placed.</p></div>
+      <div class="off-card reveal"><div class="off-num">06</div><div class="off-icon i6">👤</div><div class="off-title">1-to-1 Mentorship &amp; Progress</div><p class="off-body">A dedicated personal mentor who meets you weekly, identifies every gap before it becomes a problem, and keeps you on track from Day 1 to offer letter.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- PRICING -->
+<section id="pricing" class="sec">
+  <div class="sec-inner">
+    <div class="pricing-hdr">
+      <div class="eyebrow">Simple Honest Pricing</div>
+      <h2 class="sec-h2">What You Pay. <span class="green">What You Get.</span></h2>
+      <p class="sec-body">No hidden charges. No upsells. Live environment included.</p>
+    </div>
+    <div class="compare-table reveal" style="margin-bottom:48px;">
+      <div class="ct-head">
+        <div class="cth">What's Included</div>
+        <div class="cth">Other D365 Courses</div>
+        <div class="cth highlight">⭐ AXcelerate Power</div>
+      </div>
+      <div class="ct-row"><div class="ct-cell">Live Microsoft D365 Environment</div><div class="ct-cell center"><span class="ct-no">✗</span></div><div class="ct-cell center highlight-col"><span class="ct-yes">✓</span></div></div>
+      <div class="ct-row"><div class="ct-cell">Real Business Scenario Training</div><div class="ct-cell center"><span class="ct-no">✗</span></div><div class="ct-cell center highlight-col"><span class="ct-yes">✓</span></div></div>
+      <div class="ct-row"><div class="ct-cell">1-to-1 Mentorship</div><div class="ct-cell center"><span class="ct-no">✗</span></div><div class="ct-cell center highlight-col"><span class="ct-yes">✓</span></div></div>
+      <div class="ct-row"><div class="ct-cell">Mock Interview Rounds</div><div class="ct-cell center"><span class="ct-no">✗</span></div><div class="ct-cell center highlight-col"><span class="ct-yes">✓</span></div></div>
+      <div class="ct-row"><div class="ct-cell">100% Placement Support</div><div class="ct-cell center"><span class="ct-no">✗</span></div><div class="ct-cell center highlight-col"><span class="ct-yes">✓</span></div></div>
+      <div class="ct-row"><div class="ct-cell">Typical Price</div><div class="ct-cell center"><span style="color:var(--red);font-weight:700;">₹30K–₹60K</span></div><div class="ct-cell center highlight-col"><span class="ct-text-blue" id="tbl-price">₹20K–₹22K</span></div></div>
+    </div>
+    <div class="price-cards">
+      <div class="price-card reveal">
+        <div class="pc-plan">Standard Enrollment</div>
+        <div class="pc-price" id="std-price-display">₹22,000</div>
+        <div style="height:32px;"></div>
+        <div class="pc-divider"></div>
+        <ul class="pc-features">
+          <li class="pc-feat"><div class="pf-chk y">✓</div>Live D365 Environment Access</li>
+          <li class="pc-feat"><div class="pf-chk y">✓</div>Full Course (Finance or SCM)</li>
+          <li class="pc-feat"><div class="pf-chk y">✓</div>Scenario-Based Sessions</li>
+          <li class="pc-feat"><div class="pf-chk y">✓</div>Mock Interviews</li>
+          <li class="pc-feat"><div class="pf-chk y">✓</div>Resume &amp; Interview Prep</li>
+          <li class="pc-feat"><div class="pf-chk y">✓</div>Placement Guidance</li>
+          <li class="pc-feat"><div class="pf-chk y">✓</div>Certificate of Completion</li>
+        </ul>
+        <button class="btn-pc outline" onclick="scroll_to('contact')">Enroll at <span id="std-btn-price">₹22,000</span></button>
+      </div>
+      <div class="price-card featured reveal">
+        <div class="featured-badge">⭐ BEST VALUE</div>
+        <div class="pc-plan">🐦 Early Access — First 5 Seats</div>
+        <div class="pc-old">Regular: <span id="early-old-price">₹22,000</span></div>
+        <div class="pc-price" id="early-price-display">₹20,000</div>
+        <div class="pc-save" id="early-save-display">🎉 Save ₹2,000 · Limited Time</div>
+        <div class="pc-divider"></div>
+        <ul class="pc-features">
+          <li class="pc-feat"><div class="pf-chk y">✓</div>Everything in Standard</li>
+          <li class="pc-feat"><div class="pf-chk y">✓</div>Priority Batch Seat</li>
+          <li class="pc-feat"><div class="pf-chk y">✓</div>1-to-1 Dedicated Mentorship</li>
+          <li class="pc-feat"><div class="pf-chk y">✓</div>Lifetime Recording Access</li>
+          <li class="pc-feat"><div class="pf-chk y">✓</div>Personal Progress Reports</li>
+          <li class="pc-feat"><div class="pf-chk y">✓</div>Priority Placement Support</li>
+          <li class="pc-feat"><div class="pf-chk y">✓</div>Dual Certification</li>
+        </ul>
+        <button class="btn-pc fill" onclick="scroll_to('contact')">🚀 Claim Early Access — <span id="early-btn-price">₹20,000</span></button>
+      </div>
+    </div>
+    <div class="pricing-note">⚡ EMI available · Only <strong id="pricing-seats">2 early access seats</strong> remaining · Call <a href="tel:+917337270448" id="pricing-tel" style="color:var(--blue);font-weight:700;">73372 70448</a> to confirm</div>
+  </div>
+</section>
+
+<!-- HOW IT WORKS -->
+<section id="how" class="sec">
+  <div class="sec-inner">
+    <div class="how-hdr">
+      <div class="eyebrow">The Process</div>
+      <h2 class="sec-h2">From Day One to <span class="green">Offer Letter</span> — 5 Steps</h2>
+    </div>
+    <div class="steps">
+      <div class="step reveal"><div class="step-circle sc1">📞</div><div class="step-title">Enroll</div><p class="step-desc">Call or WhatsApp us, pick Finance or SCM, secure your seat</p></div>
+      <div class="step reveal"><div class="step-circle sc2">💻</div><div class="step-title">Train on Real D365</div><p class="step-desc">Live sessions. Real environment. Real business scenarios</p></div>
+      <div class="step reveal"><div class="step-circle sc3">🎤</div><div class="step-title">Mock Interviews</div><p class="step-desc">Practice until you're completely confident with real D365 questions</p></div>
+      <div class="step reveal"><div class="step-circle sc4">📤</div><div class="step-title">We Open Doors</div><p class="step-desc">Your resume goes to our recruiter network. Live D365 openings shared instantly</p></div>
+      <div class="step reveal"><div class="step-circle sc5">🏆</div><div class="step-title">You Get the Job</div><p class="step-desc">Offer letter signed. New career started. ₹8–25 LPA. From home.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- WHO -->
+<section id="for" class="sec">
+  <div class="sec-inner">
+    <div class="for-hdr">
+      <div class="eyebrow">Is This For Me?</div>
+      <h2 class="sec-h2">This Is <span class="amber">Exactly For You</span> If…</h2>
+      <p class="sec-body">No coding background needed. No IT degree required. Just the ambition to build a career that pays what you actually deserve.</p>
+    </div>
+    <div class="for-grid">
+      <div class="for-card reveal"><div class="for-emoji">👨‍💼</div><div class="for-title">Finance &amp; Accounts Professionals</div><p class="for-desc">Working in accounts, finance, or as a CA/CMA/MBA? D365 Finance Functional is your direct path to a ₹12–20 LPA ERP consultant role.</p><span class="for-tag">Finance Track</span></div>
+      <div class="for-card reveal"><div class="for-emoji">🎓</div><div class="for-title">Fresh Graduates</div><p class="for-desc">B.Com, MBA, BBA? Skip low-paying entry roles. D365 positions you as a specialist from day one — ₹8L+ starting salary is realistic.</p><span class="for-tag">Any Track</span></div>
+      <div class="for-card reveal"><div class="for-emoji">🔄</div><div class="for-title">Career Switchers</div><p class="for-desc">Stuck in a role with no growth? D365 ERP consulting is one of the fastest-growing career paths in the world right now.</p><span class="for-tag">Both Tracks</span></div>
+      <div class="for-card reveal"><div class="for-emoji">🏭</div><div class="for-title">Supply Chain Professionals</div><p class="for-desc">In logistics, procurement or operations? Adding D365 SCM expertise opens global remote opportunities immediately.</p><span class="for-tag">SCM Track</span></div>
+      <div class="for-card reveal"><div class="for-emoji">🌍</div><div class="for-title">International Aspirants</div><p class="for-desc">Want to work remotely for clients in UAE, UK, USA from India? D365 F&amp;O is your international consulting passport.</p><span class="for-tag">Any Track</span></div>
+      <div class="for-card reveal"><div class="for-emoji">💻</div><div class="for-title">IT Professionals</div><p class="for-desc">In tech but want higher pay and less coding? Functional consulting roles pay more and require zero programming to start.</p><span class="for-tag">Any Track</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section id="testi" class="sec">
+  <div class="sec-inner">
+    <div class="testi-hdr">
+      <div class="eyebrow">Student Stories</div>
+      <h2 class="sec-h2">Real Careers. <span class="blue">Real Paychecks.</span></h2>
+      <p class="sec-body">These are people who were exactly where you may be — and are now thriving as D365 consultants.</p>
+    </div>
+    <div class="testi-grid">
+      <div class="t-card reveal">
+        <div class="t-stars"><div class="star-sq">★</div><div class="star-sq">★</div><div class="star-sq">★</div><div class="star-sq">★</div><div class="star-sq">★</div></div>
+        <p class="t-quote" id="t1-quote">"I was earning ₹25,000/month in a regular accounts job and had never heard of ERP. Six weeks after finishing D365 Finance Functional at AXcelerate Power, I had an offer from EY. The mock interviews were word-for-word what they asked me in the real one. I was ready."</p>
+        <div class="t-sep"></div>
+        <div class="t-person"><div class="t-av av-b" id="t1-av">SK</div><div><div class="t-name" id="t1-name">Suresh Kumar</div><div class="t-role" id="t1-role">D365 Finance Consultant · EY</div><div class="t-sal" id="t1-sal">💰 Now Earning ₹9.5 LPA</div></div></div>
+      </div>
+      <div class="t-card reveal">
+        <div class="t-stars"><div class="star-sq">★</div><div class="star-sq">★</div><div class="star-sq">★</div><div class="star-sq">★</div><div class="star-sq">★</div></div>
+        <p class="t-quote" id="t2-quote">"The 1-to-1 mentorship is what makes AXcelerate Power genuinely different. My mentor found my weak spots every single week and fixed them before they became interview problems. I received 3 offers and chose Accenture. The live environment was priceless."</p>
+        <div class="t-sep"></div>
+        <div class="t-person"><div class="t-av av-g" id="t2-av">PR</div><div><div class="t-name" id="t2-name">Preethi Ramesh</div><div class="t-role" id="t2-role">D365 SCM Consultant · Accenture</div><div class="t-sal" id="t2-sal">💰 Now Earning ₹11 LPA</div></div></div>
+      </div>
+      <div class="t-card reveal">
+        <div class="t-stars"><div class="star-sq">★</div><div class="star-sq">★</div><div class="star-sq">★</div><div class="star-sq">★</div><div class="star-sq">★</div></div>
+        <p class="t-quote" id="t3-quote">"Non-IT background. I was honestly scared. But the scenario-based approach made D365 feel real and practical immediately — I was processing actual transactions, not just watching videos. Placed at Infosys in 2 months. AXcelerate Power is the only course you need."</p>
+        <div class="t-sep"></div>
+        <div class="t-person"><div class="t-av av-a" id="t3-av">AM</div><div><div class="t-name" id="t3-name">Arjun Menon</div><div class="t-role" id="t3-role">D365 Functional Analyst · Infosys</div><div class="t-sal" id="t3-sal">💰 Now Earning ₹8.8 LPA</div></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq" class="sec">
+  <div class="faq-inner">
+    <div class="faq-hdr">
+      <div class="eyebrow">Questions</div>
+      <h2 class="sec-h2" style="text-align:center;">Every Answer. <span class="blue">No Spin.</span></h2>
+    </div>
+    <div class="faq-list" id="faq-list">
+      <div class="fq"><div class="fq-q"><span class="fq-q-text">What's included in the ₹20,000 Early Access price?</span><div class="fq-icon">+</div></div><div class="fq-a"><p class="fq-a-text">Everything: Live Microsoft D365 environment access, full course (Finance or SCM Functional), scenario-based live training, recorded sessions, mock interview rounds, complete interview prep kit (resume + LinkedIn + Q&A bank), weekly 1-to-1 mentorship, and 100% placement guidance until your offer letter arrives. No hidden costs.</p></div></div>
+      <div class="fq"><div class="fq-q"><span class="fq-q-text">What is the difference between ₹20,000 and ₹22,000?</span><div class="fq-icon">+</div></div><div class="fq-a"><p class="fq-a-text">The course content and everything included is identical. ₹20,000 is the Early Access price exclusively for the first 5 students per batch. Once those seats are filled, the price becomes ₹22,000 for all subsequent enrollments. Both include the live D365 environment.</p></div></div>
+      <div class="fq"><div class="fq-q"><span class="fq-q-text">Do I need IT or ERP experience to join?</span><div class="fq-icon">+</div></div><div class="fq-a"><p class="fq-a-text">No. Our best-placed students come from pure finance, accounts, logistics, banking, and completely unrelated fields. We start from your foundation. No coding. No programming required.</p></div></div>
+      <div class="fq"><div class="fq-q"><span class="fq-q-text">How is the live D365 environment different from other courses?</span><div class="fq-icon">+</div></div><div class="fq-a"><p class="fq-a-text">Other courses show screenshots or pre-recorded demos. We give you your own login to a real, live Microsoft Dynamics 365 F&O environment where you process actual invoices, run actual reports, and configure actual modules — exactly as a consultant does.</p></div></div>
+      <div class="fq"><div class="fq-q"><span class="fq-q-text">Can I join from outside India?</span><div class="fq-icon">+</div></div><div class="fq-a"><p class="fq-a-text">Yes. The training is 100% online. Students join from UAE, UK, USA, Canada, Australia and across India. Live sessions are online and full recordings are provided for any time zone.</p></div></div>
+      <div class="fq"><div class="fq-q"><span class="fq-q-text">What does "100% Placement Support" mean?</span><div class="fq-icon">+</div></div><div class="fq-a"><p class="fq-a-text">We work alongside you until you receive your offer letter — not just until the course ends. We build your D365 resume, optimise your LinkedIn, share live job openings from our recruiter network the moment they appear, and debrief you after every interview. Ongoing and personal.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA BAND -->
+<section id="cta">
+  <div class="cta-band reveal">
+    <div class="cta-left">
+      <div class="cta-eyebrow">Limited Offer · Act Today</div>
+      <h2 class="cta-h">Only 2 Early Access Seats Left at <span class="amber" id="cta-price">₹20,000.</span></h2>
+      <p class="cta-p">Once these 2 seats are gone, the price returns to <span id="cta-std-price">₹22,000</span>. Same world-class training, same live environment, same placement support — but ₹2,000 more. Make one call today.</p>
+    </div>
+    <div class="cta-right">
+      <div class="cta-mini-label">Early Access Seat Status</div>
+      <div class="cta-mini-seats"><div class="cms t"></div><div class="cms t"></div><div class="cms t"></div><div class="cms"></div><div class="cms"></div></div>
+      <div class="cta-urgency">⚡ 3 of 5 early seats filled · 2 remaining</div>
+      <div class="cta-price-row">
+        <div class="cta-price" id="cta-big-price">₹20,000</div>
+        <div class="cta-price-old">After: <span id="cta-after-price">₹22,000</span></div>
+      </div>
+      <button class="btn-cta-w" onclick="scroll_to('contact')">📩 Book My Seat Now</button>
+      <a href="https://wa.me/917337270448?text=Hi!%20I%20want%20to%20claim%20an%20Early%20Access%20seat" class="btn-cta-wa" id="cta-wa-link" target="_blank">
+        <svg viewBox="0 0 24 24" width="18" height="18" fill="white"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347"/></svg>
+        WhatsApp to Enroll Instantly
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="contact-grid">
+    <div class="contact-info">
+      <div class="eyebrow">Get In Touch</div>
+      <h2>Ready to Start? <span class="blue">Let's Talk.</span></h2>
+      <p>Fill the form and we'll call you within 2 hours. Or reach us directly — completely free consultation to find the right track for your background.</p>
+      <div class="ci-items">
+        <div class="ci-item"><div class="ci-icon">📞</div><div class="ci-text"><h4>Call / WhatsApp</h4><p><a href="tel:+917337270448" id="ci-phone-link">+91 <span id="ci-phone">73372 70448</span></a> · <span id="ci-hours">Mon–Sat, 9 AM – 8 PM IST</span></p></div></div>
+        <div class="ci-item"><div class="ci-icon">✉️</div><div class="ci-text"><h4>Email</h4><p><a href="/cdn-cgi/l/email-protection#b2d1dad3dbc6d3dccbd3c0d3df8186f2d5dfd3dbde9cd1dddf" id="ci-email-link"><span id="ci-email"><span class="__cf_email__" data-cfemail="cfaca7aea6bbaea1b6aebdaea2fcfb8fa8a2aea6a3e1aca0a2">[email&#160;protected]</span></span></a></p></div></div>
+        <div class="ci-item"><div class="ci-icon">💬</div><div class="ci-text"><h4>WhatsApp Chat</h4><p><a href="https://wa.me/917337270448" id="ci-wa-link" target="_blank">Message us directly</a> — we reply fast</p></div></div>
+        <div class="ci-item"><div class="ci-icon">🌐</div><div class="ci-text"><h4>Training Mode</h4><p id="ci-mode">100% Online · Live Sessions · Recordings Included · Any Country</p></div></div>
+        <div class="ci-item"><div class="ci-icon">⏰</div><div class="ci-text"><h4>Batch Timings</h4><p id="ci-batch">Weekday &amp; Weekend batches · Flexible for working professionals</p></div></div>
+      </div>
+    </div>
+    <div class="contact-form">
+      <div class="cf-title">📩 Book Your Free Consultation</div>
+      <form id="contact-form" action="https://formspree.io/f/YOUR_FORMSPREE_ID" method="POST">
+        <input type="hidden" name="_subject" value="New D365 Training Enquiry — AXcelerate Power">
+        <input type="text" name="_gotcha" style="display:none" tabindex="-1">
+        <div class="form-row">
+          <div class="fg"><label>First Name</label><input type="text" name="first_name" placeholder="Ravi" required></div>
+          <div class="fg"><label>Last Name</label><input type="text" name="last_name" placeholder="Kumar"></div>
+        </div>
+        <div class="fg"><label>Phone / WhatsApp *</label><input type="tel" name="phone" placeholder="+91 00000 00000" required></div>
+        <div class="fg"><label>Email Address</label><input type="email" name="email" placeholder="you@email.com"></div>
+        <div class="fg">
+          <label>I'm Interested In</label>
+          <select name="course_interest" required>
+            <option value="">Select your track...</option>
+            <option>D365 F&O — Finance Functional</option>
+            <option>D365 F&O — SCM Functional</option>
+            <option>Both Finance &amp; SCM (Combo)</option>
+            <option>Not sure — need guidance first</option>
+          </select>
+        </div>
+        <div class="fg"><label>Your Background (Optional)</label><textarea name="background" placeholder="E.g. I work in accounts for 4 years, want to switch to ERP consulting..."></textarea></div>
+        <button type="submit" class="btn-submit" id="form-submit-btn">⚡ Get My Free Consultation Call</button>
+        <p class="cf-note">We call back within 2 hours · Zero spam · Zero pressure</p>
+      </form>
+      <div class="form-sent" id="form-sent">✅ Thank you! We'll call you within 2 hours. WhatsApp us at <a href="https://wa.me/917337270448" target="_blank" style="color:var(--green);font-weight:700;">+91 73372 70448</a> for an instant reply.</div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-inner">
+    <div class="ft">
+      <div>
+        <div class="ft-brand-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M12 2L4.5 19.5H9.5L12 13.5L14.5 19.5H19.5L12 2Z" fill="white"/><circle cx="18.5" cy="5.5" r="2.5" fill="#f59e0b"/></svg></div>
+        <div class="ft-name"><span class="ax">AX</span>celerate Power</div>
+        <p class="ft-desc">India's most specialised Microsoft Dynamics 365 F&O training. Finance Functional &amp; SCM Functional. Real environment. Real mentorship. Real placements.</p>
+      </div>
+      <div class="fc"><h4>Courses</h4><a href="#courses">Finance Functional</a><a href="#courses">SCM Functional</a><a href="#pricing">Pricing</a><a href="#how">How It Works</a></div>
+      <div class="fc"><h4>Company</h4><a href="#testi">Student Reviews</a><a href="#for">Who Should Join</a><a href="#faq">FAQ</a><a href="#contact">Contact</a></div>
+      <div class="fc"><h4>Contact</h4>
+        <a href="tel:+917337270448" id="ft-phone">📞 73372 70448</a>
+        <a href="/cdn-cgi/l/email-protection#17747f767e6376796e7665767a242357707a767e7b3974787a" id="ft-email">✉️ <span class="__cf_email__" data-cfemail="e2818a838b96838c9b8390838fd1d6a2858f838b8ecc818d8f">[email&#160;protected]</span></a>
+        <a href="https://wa.me/917337270448" id="ft-wa" target="_blank">💬 WhatsApp</a>
+        <a href="#contact">📩 Enquiry Form</a>
+      </div>
+    </div>
+    <div class="fb">
+      <div class="fb-copy">© 2025 AXcelerate Power · Microsoft Dynamics 365 F&O Training · All Rights Reserved</div>
+      <div class="fb-right">Built to Lead the D365 Training Market</div>
+    </div>
+  </div>
+</footer>
+
+<!-- ════════════════════════════════════════
+     ADMIN LOGIN (shows first)
+════════════════════════════════════════ -->
+<div id="admin-login">
+  <div class="al-box">
+    <div class="al-logo">⚡</div>
+    <div class="al-title">Admin Panel</div>
+    <div class="al-sub">AXcelerate Power — Authorised Access Only</div>
+    <input type="password" class="al-input" id="al-pwd" placeholder="Enter admin password" autocomplete="off">
+    <button class="al-btn" onclick="adminLogin()">Sign In →</button>
+    <div class="al-err" id="al-err">❌ Wrong password. Try again.</div>
+    <div class="al-hint">Default: axcelerate2025 · Change it in Settings after login</div>
+  </div>
+</div>
+
+<!-- ════════════════════════════════════════
+     ADMIN OVERLAY
+════════════════════════════════════════ -->
+<div id="admin-overlay">
+  <div id="admin-shell">
+
+    <!-- Sidebar -->
+    <div class="adm-sb">
+      <div class="adm-logo">
+        <div class="adm-logo-ico">⚡</div>
+        <div class="adm-logo-tx">AXcelerate Admin<span>Edit · Save · Go Live</span></div>
+      </div>
+      <span class="as-lbl">Content</span>
+      <div class="as-item act" data-p="contact" onclick="admPanel(this,'contact')"><span class="as-icon">📞</span>Contact Info</div>
+      <div class="as-item" data-p="pricing" onclick="admPanel(this,'pricing')"><span class="as-icon">💰</span>Pricing & Seats</div>
+      <div class="as-item" data-p="hero" onclick="admPanel(this,'hero')"><span class="as-icon">🎯</span>Hero Section</div>
+      <div class="as-item" data-p="testimonials" onclick="admPanel(this,'testimonials')"><span class="as-icon">⭐</span>Testimonials</div>
+      <div class="as-item" data-p="courses" onclick="admPanel(this,'courses')"><span class="as-icon">📚</span>Courses</div>
+      <div class="as-item" data-p="faq" onclick="admPanel(this,'faq')"><span class="as-icon">❓</span>FAQ</div>
+      <div class="as-div"></div>
+      <span class="as-lbl">Account</span>
+      <div class="as-item" data-p="settings" onclick="admPanel(this,'settings')"><span class="as-icon">⚙️</span>Password</div>
+      <div class="as-div"></div>
+      <div class="as-item" onclick="closeAdmin()" style="color:rgba(255,100,100,.6)"><span class="as-icon">✕</span>Close Panel</div>
+    </div>
+
+    <!-- Main -->
+    <div class="adm-main">
+
+      <!-- CONTACT -->
+      <div class="adm-panel act" id="ap-contact">
+        <div class="adm-hdr"><div class="ah-info"><h2>📞 Contact Information</h2><p>Phone, email, hours — updated live on the website instantly</p></div><div class="adm-hdr-btns"><button class="btn-aclose" onclick="closeAdmin()">✕ Close</button><button class="btn-asave" onclick="admSave()">💾 Save & Apply</button></div></div>
+        <div style="padding:24px 28px">
+          <div class="ac"><div class="ac-hd"><span class="ac-ic">📞</span><div class="ac-nm">Phone & WhatsApp</div></div>
+          <div class="ac-bd">
+            <div class="ag-row">
+              <div class="ag"><label class="ag lbl">Phone (for tel: links)</label><span class="ag-hint">Country code + number, no spaces (e.g. 917337270448)</span><input class="ai" id="a-phone" placeholder="917337270448"></div>
+              <div class="ag"><label class="ag lbl">Display Number</label><span class="ag-hint">Human format shown on site</span><input class="ai" id="a-phone-disp" placeholder="+91 73372 70448"></div>
+            </div>
+          </div></div>
+          <div class="ac"><div class="ac-hd"><span class="ac-ic">✉️</span><div class="ac-nm">Email Address</div></div>
+          <div class="ac-bd"><div class="ag"><label class="ag lbl">Email</label><input class="ai" id="a-email" placeholder="chaitanyaram34@gmail.com"></div></div></div>
+          <div class="ac"><div class="ac-hd"><span class="ac-ic">⏰</span><div class="ac-nm">Office Hours & Batch Info</div></div>
+          <div class="ac-bd">
+            <div class="ag"><label class="ag lbl">Available Hours</label><input class="ai" id="a-hours" placeholder="Mon–Sat, 9 AM – 8 PM IST"></div>
+            <div class="ag"><label class="ag lbl">Batch Timing Description</label><input class="ai" id="a-batch" placeholder="Weekday & Weekend batches · Flexible for working professionals"></div>
+          </div></div>
+          <div class="ac"><div class="ac-hd"><span class="ac-ic">📝</span><div class="ac-nm">Formspree ID (Contact Form Email)</div></div>
+          <div class="ac-bd"><div class="ag"><label class="ag lbl">Formspree Form ID</label><span class="ag-hint">Get free from formspree.io → Create form with your Gmail → Copy ID (e.g. xpzgkdwv)</span><input class="ai" id="a-formspree" placeholder="xpzgkdwv"></div></div></div>
+        </div>
+      </div>
+
+      <!-- PRICING -->
+      <div class="adm-panel" id="ap-pricing">
+        <div class="adm-hdr"><div class="ah-info"><h2>💰 Pricing & Seats</h2><p>Update prices and seat counter — applies everywhere on the page</p></div><div class="adm-hdr-btns"><button class="btn-aclose" onclick="closeAdmin()">✕ Close</button><button class="btn-asave" onclick="admSave()">💾 Save & Apply</button></div></div>
+        <div style="padding:24px 28px">
+          <div class="ac"><div class="ac-hd"><span class="ac-ic">🏷️</span><div class="ac-nm">Course Prices</div><div class="ac-sub">Numbers only, in Indian Rupees</div></div>
+          <div class="ac-bd">
+            <div class="ag-row">
+              <div class="ag"><label class="ag lbl">Early Access Price (₹)</label><input class="ai" id="a-early" type="number" value="20000"></div>
+              <div class="ag"><label class="ag lbl">Standard Price (₹)</label><input class="ai" id="a-std" type="number" value="22000"></div>
+            </div>
+            <div class="ag"><label class="ag lbl">Salary Range (shown in hero)</label><input class="ai" id="a-salary" value="₹8L – ₹25L"></div>
+          </div></div>
+          <div class="ac"><div class="ac-hd"><span class="ac-ic">🪑</span><div class="ac-nm">Seat Counter</div></div>
+          <div class="ac-bd">
+            <div class="ag-row">
+              <div class="ag"><label class="ag lbl">Total Seats Per Batch</label><input class="ai" id="a-total" type="number" value="5" min="3" max="20" oninput="admSeatPrev()"></div>
+              <div class="ag"><label class="ag lbl">Seats Already Filled</label><input class="ai" id="a-filled" type="number" value="3" min="0" max="20" oninput="admSeatPrev()"></div>
+            </div>
+            <div class="ag"><label class="ag lbl">Live Preview</label><div class="seat-preview-bar" id="adm-seat-bar"></div><div class="seat-preview-cap" id="adm-seat-cap">Loading...</div></div>
+          </div></div>
+          <div class="ac"><div class="ac-hd"><span class="ac-ic">📊</span><div class="ac-nm">Stats (Hero Card)</div></div>
+          <div class="ac-bd">
+            <div class="ag-row-3">
+              <div class="ag"><label class="ag lbl">Placement Rate</label><input class="ai" id="a-stat1" value="98%"></div>
+              <div class="ag"><label class="ag lbl">D365 Jobs Now</label><input class="ai" id="a-stat2" value="500+"></div>
+              <div class="ag"><label class="ag lbl">Avg. Time to Job</label><input class="ai" id="a-stat3" value="6 Wks"></div>
+            </div>
+          </div></div>
+        </div>
+      </div>
+
+      <!-- HERO -->
+      <div class="adm-panel" id="ap-hero">
+        <div class="adm-hdr"><div class="ah-info"><h2>🎯 Hero Section</h2><p>Main headline, description and company tags</p></div><div class="adm-hdr-btns"><button class="btn-aclose" onclick="closeAdmin()">✕ Close</button><button class="btn-asave" onclick="admSave()">💾 Save & Apply</button></div></div>
+        <div style="padding:24px 28px">
+          <div class="ac"><div class="ac-hd"><span class="ac-ic">📰</span><div class="ac-nm">Main Headline (3 lines)</div></div>
+          <div class="ac-bd">
+            <div class="ag"><label class="ag lbl">Line 1 (plain text)</label><input class="ai" id="a-h1" value="The Career That Pays"></div>
+            <div class="ag"><label class="ag lbl">Line 2 (shown in blue gradient)</label><input class="ai" id="a-h2" value="₹8 Lakh to ₹25 Lakh"></div>
+            <div class="ag"><label class="ag lbl">Line 3 (shown in amber gradient)</label><input class="ai" id="a-h3" value="Call Away."></div>
+            <div class="ag"><label class="ag lbl">Hero Description Paragraph</label><textarea class="ata" id="a-hdesc">Master Microsoft Dynamics 365 Finance & Operations — the world's most in-demand ERP. Train on a real live D365 environment, learn through actual business scenarios, and get placed with 100% support. All online. All from home.</textarea></div>
+          </div></div>
+          <div class="ac"><div class="ac-hd"><span class="ac-ic">🏢</span><div class="ac-nm">Placement Companies Strip</div><div class="ac-sub">One company per line</div></div>
+          <div class="ac-bd"><div class="ag"><label class="ag lbl">Companies</label><textarea class="ata" id="a-companies" style="min-height:140px">Accenture
+EY
+Deloitte
+Infosys
+TCS
+Wipro
+HCL
+Capgemini
+Microsoft Partners</textarea></div></div></div>
+          <div class="ac"><div class="ac-hd"><span class="ac-ic">📢</span><div class="ac-nm">Top Ticker Bar Messages</div></div>
+          <div class="ac-bd">
+            <div class="ag"><label class="ag lbl">Ticker 1</label><input class="ai" id="a-t1" value="🔥 Early Access: First 5 seats at ₹20,000 — Only 2 seats left"></div>
+            <div class="ag"><label class="ag lbl">Ticker 2</label><input class="ai" id="a-t2" value="💼 D365 Consultants earn ₹8–25 LPA"></div>
+            <div class="ag"><label class="ag lbl">Ticker 3</label><input class="ai" id="a-t3" value="⚡ Live Microsoft D365 environment included in price"></div>
+            <div class="ag"><label class="ag lbl">Ticker 4</label><input class="ai" id="a-t4" value="🌍 100% Online — Join from anywhere in the world"></div>
+            <div class="ag"><label class="ag lbl">Ticker 5</label><input class="ai" id="a-t5" value="📞 Call Now: +91 73372 70448"></div>
+          </div></div>
+        </div>
+      </div>
+
+      <!-- TESTIMONIALS -->
+      <div class="adm-panel" id="ap-testimonials">
+        <div class="adm-hdr"><div class="ah-info"><h2>⭐ Testimonials</h2><p>Edit student success stories</p></div><div class="adm-hdr-btns"><button class="btn-aclose" onclick="closeAdmin()">✕ Close</button><button class="btn-asave" onclick="admSave()">💾 Save & Apply</button></div></div>
+        <div style="padding:24px 28px">
+          <div class="ac"><div class="ac-hd"><span class="ac-ic">⭐</span><div class="ac-nm">Testimonial 1</div></div>
+          <div class="ac-bd">
+            <div class="ag"><label class="ag lbl">Review Text</label><textarea class="ata" id="a-t1q">"I was earning ₹25,000/month in a regular accounts job and had never heard of ERP. Six weeks after finishing D365 Finance Functional at AXcelerate Power, I had an offer from EY. The mock interviews were word-for-word what they asked me in the real one. I was ready."</textarea></div>
+            <div class="ag-row">
+              <div class="ag"><label class="ag lbl">Full Name</label><input class="ai" id="a-t1n" value="Suresh Kumar"></div>
+              <div class="ag"><label class="ag lbl">Initials (avatar)</label><input class="ai" id="a-t1i" value="SK" maxlength="3"></div>
+            </div>
+            <div class="ag-row">
+              <div class="ag"><label class="ag lbl">Role & Company</label><input class="ai" id="a-t1r" value="D365 Finance Consultant · EY"></div>
+              <div class="ag"><label class="ag lbl">Salary / Package</label><input class="ai" id="a-t1s" value="💰 Now Earning ₹9.5 LPA"></div>
+            </div>
+          </div></div>
+          <div class="ac"><div class="ac-hd"><span class="ac-ic">⭐</span><div class="ac-nm">Testimonial 2</div></div>
+          <div class="ac-bd">
+            <div class="ag"><label class="ag lbl">Review Text</label><textarea class="ata" id="a-t2q">"The 1-to-1 mentorship is what makes AXcelerate Power genuinely different. My mentor found my weak spots every single week and fixed them before they became interview problems. I received 3 offers and chose Accenture. The live environment was priceless."</textarea></div>
+            <div class="ag-row">
+              <div class="ag"><label class="ag lbl">Full Name</label><input class="ai" id="a-t2n" value="Preethi Ramesh"></div>
+              <div class="ag"><label class="ag lbl">Initials (avatar)</label><input class="ai" id="a-t2i" value="PR" maxlength="3"></div>
+            </div>
+            <div class="ag-row">
+              <div class="ag"><label class="ag lbl">Role & Company</label><input class="ai" id="a-t2r" value="D365 SCM Consultant · Accenture"></div>
+              <div class="ag"><label class="ag lbl">Salary / Package</label><input class="ai" id="a-t2s" value="💰 Now Earning ₹11 LPA"></div>
+            </div>
+          </div></div>
+          <div class="ac"><div class="ac-hd"><span class="ac-ic">⭐</span><div class="ac-nm">Testimonial 3</div></div>
+          <div class="ac-bd">
+            <div class="ag"><label class="ag lbl">Review Text</label><textarea class="ata" id="a-t3q">"Non-IT background. I was honestly scared. But the scenario-based approach made D365 feel real and practical immediately — I was processing actual transactions, not just watching videos. Placed at Infosys in 2 months. AXcelerate Power is the only course you need."</textarea></div>
+            <div class="ag-row">
+              <div class="ag"><label class="ag lbl">Full Name</label><input class="ai" id="a-t3n" value="Arjun Menon"></div>
+              <div class="ag"><label class="ag lbl">Initials (avatar)</label><input class="ai" id="a-t3i" value="AM" maxlength="3"></div>
+            </div>
+            <div class="ag-row">
+              <div class="ag"><label class="ag lbl">Role & Company</label><input class="ai" id="a-t3r" value="D365 Functional Analyst · Infosys"></div>
+              <div class="ag"><label class="ag lbl">Salary / Package</label><input class="ai" id="a-t3s" value="💰 Now Earning ₹8.8 LPA"></div>
+            </div>
+          </div></div>
+        </div>
+      </div>
+
+      <!-- COURSES -->
+      <div class="adm-panel" id="ap-courses">
+        <div class="adm-hdr"><div class="ah-info"><h2>📚 Course Details</h2><p>Edit course names, descriptions and duration</p></div><div class="adm-hdr-btns"><button class="btn-aclose" onclick="closeAdmin()">✕ Close</button><button class="btn-asave" onclick="admSave()">💾 Save & Apply</button></div></div>
+        <div style="padding:24px 28px">
+          <div class="ac"><div class="ac-hd"><span class="ac-ic">💰</span><div class="ac-nm">Finance Functional Track</div></div>
+          <div class="ac-bd">
+            <div class="ag"><label class="ag lbl">Course Name</label><input class="ai" id="a-fn" value="D365 F&O — Finance Functional"></div>
+            <div class="ag"><label class="ag lbl">Description</label><textarea class="ata" id="a-fd">Learn how global enterprises manage their complete financial operations in Microsoft D365 — accounts, invoices, tax, budgets, reports and period-close — just like a real consultant on a live project.</textarea></div>
+            <div class="ag"><label class="ag lbl">Duration</label><input class="ai" id="a-fdur" value="3–4 Months"></div>
+          </div></div>
+          <div class="ac"><div class="ac-hd"><span class="ac-ic">📦</span><div class="ac-nm">SCM Functional Track</div></div>
+          <div class="ac-bd">
+            <div class="ag"><label class="ag lbl">Course Name</label><input class="ai" id="a-sn" value="D365 F&O — SCM Functional"></div>
+            <div class="ag"><label class="ag lbl">Description</label><textarea class="ata" id="a-sd">Master how global companies manage their supply chain end-to-end in Microsoft D365 — procurement, inventory, warehouse, production and delivery — exactly as in a real client implementation.</textarea></div>
+            <div class="ag"><label class="ag lbl">Duration</label><input class="ai" id="a-sdur" value="3–4 Months"></div>
+          </div></div>
+        </div>
+      </div>
+
+      <!-- FAQ -->
+      <div class="adm-panel" id="ap-faq">
+        <div class="adm-hdr"><div class="ah-info"><h2>❓ FAQ</h2><p>Edit, add or remove FAQ questions and answers</p></div><div class="adm-hdr-btns"><button class="btn-aclose" onclick="closeAdmin()">✕ Close</button><button class="btn-asave" onclick="admSave()">💾 Save & Apply</button></div></div>
+        <div style="padding:24px 28px" id="ap-faq-inner"></div>
+      </div>
+
+      <!-- SETTINGS -->
+      <div class="adm-panel" id="ap-settings">
+        <div class="adm-hdr"><div class="ah-info"><h2>⚙️ Change Password</h2><p>Update your admin panel password</p></div><div class="adm-hdr-btns"><button class="btn-aclose" onclick="closeAdmin()">✕ Close</button></div></div>
+        <div style="padding:24px 28px">
+          <div class="ac"><div class="ac-hd"><span class="ac-ic">🔐</span><div class="ac-nm">Admin Password</div></div>
+          <div class="ac-bd">
+            <div class="ag"><label class="ag lbl">Current Password</label><input type="password" class="ai" id="a-cur"></div>
+            <div class="ag-row">
+              <div class="ag"><label class="ag lbl">New Password</label><input type="password" class="ai" id="a-new"></div>
+              <div class="ag"><label class="ag lbl">Confirm New Password</label><input type="password" class="ai" id="a-cnf"></div>
+            </div>
+            <button class="btn-asave" style="margin-top:6px" onclick="changePwd()">🔐 Update Password</button>
+          </div></div>
+          <div class="ac" style="margin-top:16px"><div class="ac-hd"><span class="ac-ic">ℹ️</span><div class="ac-nm">How to Access Admin</div></div>
+          <div class="ac-bd" style="font-size:.85rem;color:#64748b;line-height:1.7">
+            Press <strong style="color:#0a0f1e">Ctrl + Shift + A</strong> on any page to open this admin panel.<br>
+            All your changes are saved in the browser and applied instantly to the live page.<br>
+            <strong style="color:#0a0f1e">Note:</strong> Settings are stored in browser storage. If you clear browser data, you'll need to re-enter settings. Your live website on GitHub won't change — it updates only for visitors using this browser session.
+          </div></div>
+        </div>
+      </div>
+
+    </div><!-- adm-main -->
+  </div><!-- admin-shell -->
+</div><!-- admin-overlay -->
+
+<!-- Toast -->
+<div class="adm-toast" id="adm-toast">✅ Changes saved and applied to the page!</div>
+
+<!-- Admin hint -->
+<div id="admin-hint">Admin: Ctrl + Shift + A</div>
+
+<script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script>
+/* ══════════════════════════════════════
+   WEBSITE JAVASCRIPT
+══════════════════════════════════════ */
+// Scroll reveal
+const rObs = new IntersectionObserver(entries => {
+  entries.forEach(e => { if(e.isIntersecting) e.target.classList.add('show'); });
+}, {threshold:.1});
+document.querySelectorAll('.reveal,.reveal-l,.reveal-r').forEach(el => rObs.observe(el));
+
+// Nav scroll
+const navEl = document.getElementById('main-nav');
+window.addEventListener('scroll', () => navEl.classList.toggle('scrolled', window.scrollY > 40), {passive:true});
+
+// Smooth scroll
+function scroll_to(id) {
+  const el = document.getElementById(id);
+  if(el) el.scrollIntoView({behavior:'smooth'});
+}
+document.querySelectorAll('a[href^="#"]').forEach(a => {
+  a.addEventListener('click', e => {
+    const t = document.querySelector(a.getAttribute('href'));
+    if(t) { e.preventDefault(); t.scrollIntoView({behavior:'smooth'}); }
+  });
+});
+
+// FAQ
+document.addEventListener('click', e => {
+  const q = e.target.closest('.fq-q');
+  if(!q) return;
+  const item = q.closest('.fq');
+  const was = item.classList.contains('open');
+  document.querySelectorAll('.fq').forEach(i => i.classList.remove('open'));
+  if(!was) item.classList.add('open');
+});
+
+// Seat counter
+let filled = 3, total = 5;
+function updateSeats() {
+  const left = total - filled;
+  setText('hero-seats-count', left + ' of ' + total + ' left');
+  setText('hero-seats-cap', filled + ' seats filled · ' + left + ' early access seats at ₹20,000 remaining');
+  setText('tb-n', left + ' seats left');
+  setText('pricing-seats', left + ' early access seats');
+  const segs = document.querySelectorAll('#hero-seats-bar .sb-seg');
+  segs.forEach((s,i) => s.classList.toggle('filled', i < filled));
+}
+function setText(id, val) { const el = document.getElementById(id); if(el) el.textContent = val; }
+updateSeats();
+setTimeout(() => { if(filled < total - 1) { filled++; updateSeats(); } }, 60000);
+
+// Nav active link
+const secs = document.querySelectorAll('section[id]');
+const links = document.querySelectorAll('.nav-links a');
+window.addEventListener('scroll', () => {
+  let cur = '';
+  secs.forEach(s => { if(window.scrollY >= s.offsetTop - 120) cur = s.id; });
+  links.forEach(a => { a.style.color = a.getAttribute('href') === '#' + cur ? 'var(--blue)' : ''; });
+}, {passive:true});
+
+// Contact form
+const cf = document.getElementById('contact-form');
+if(cf) {
+  cf.addEventListener('submit', async e => {
+    e.preventDefault();
+    const btn = document.getElementById('form-submit-btn');
+    btn.textContent = 'Sending...';
+    btn.disabled = true;
+    try {
+      const res = await fetch(cf.action, {method:'POST',body:new FormData(cf),headers:{Accept:'application/json'}});
+      if(res.ok) {
+        cf.style.display = 'none';
+        document.getElementById('form-sent').style.display = 'block';
+      } else throw new Error();
+    } catch {
+      btn.textContent = '⚡ Get My Free Consultation Call';
+      btn.disabled = false;
+      window.open('https://wa.me/917337270448?text=Hi!%20I%20want%20a%20free%20consultation%20for%20D365%20training%20at%20AXcelerate%20Power', '_blank');
+    }
+  });
+}
+
+/* ══════════════════════════════════════
+   ADMIN PANEL SYSTEM
+   Open: Ctrl + Shift + A
+══════════════════════════════════════ */
+const ADM_DEFAULT_PWD = 'axcelerate2025';
+let adminOpen = false;
+
+function getPwd() { return localStorage.getItem('ax_pwd') || ADM_DEFAULT_PWD; }
+
+// Keyboard shortcut
+document.addEventListener('keydown', e => {
+  if(e.ctrlKey && e.shiftKey && e.key === 'A') {
+    e.preventDefault();
+    if(!adminOpen) openAdminLogin();
+  }
+  if(e.key === 'Escape' && adminOpen) closeAdmin();
+});
+
+function openAdminLogin() {
+  document.getElementById('admin-login').classList.add('show');
+  document.getElementById('al-pwd').value = '';
+  document.getElementById('al-err').style.display = 'none';
+  setTimeout(() => document.getElementById('al-pwd').focus(), 100);
+}
+
+document.getElementById('al-pwd').addEventListener('keydown', e => {
+  if(e.key === 'Enter') adminLogin();
+});
+
+function adminLogin() {
+  const v = document.getElementById('al-pwd').value;
+  if(v === getPwd()) {
+    document.getElementById('admin-login').classList.remove('show');
+    document.getElementById('admin-overlay').classList.add('open');
+    adminOpen = true;
+    loadAdminFields();
+    admSeatPrev();
+    renderFaqEditor();
+  } else {
+    document.getElementById('al-err').style.display = 'block';
+    document.getElementById('al-pwd').value = '';
+    document.getElementById('al-pwd').focus();
+  }
+}
+
+function closeAdmin() {
+  document.getElementById('admin-overlay').classList.remove('open');
+  document.getElementById('admin-login').classList.remove('show');
+  adminOpen = false;
+}
+
+function admPanel(el, id) {
+  document.querySelectorAll('.as-item').forEach(i => i.classList.remove('act'));
+  document.querySelectorAll('.adm-panel').forEach(p => p.classList.remove('act'));
+  el.classList.add('act');
+  document.getElementById('ap-' + id).classList.add('act');
+  if(id === 'faq') renderFaqEditor();
+  if(id === 'pricing') setTimeout(admSeatPrev, 50);
+}
+
+/* ── Load / Save to localStorage ── */
+const AKEYS = ['phone','phone-disp','email','hours','batch','formspree',
+  'early','std','salary','total','filled','stat1','stat2','stat3',
+  'h1','h2','h3','hdesc','companies','t1','t2','t3','t4','t5',
+  't1q','t1n','t1i','t1r','t1s','t2q','t2n','t2i','t2r','t2s','t3q','t3n','t3i','t3r','t3s',
+  'fn','fd','fdur','sn','sd','sdur'];
+
+function loadAdminFields() {
+  AKEYS.forEach(k => {
+    const saved = localStorage.getItem('axadm_' + k);
+    const el = document.getElementById('a-' + k);
+    if(saved !== null && el) el.value = saved;
+  });
+}
+
+function admSave() {
+  // Save all fields
+  AKEYS.forEach(k => {
+    const el = document.getElementById('a-' + k);
+    if(el) localStorage.setItem('axadm_' + k, el.value);
+  });
+  // Save FAQs
+  const fqs = collectFaqs();
+  if(fqs) localStorage.setItem('axadm_faqs', JSON.stringify(fqs));
+
+  // Apply changes live to the page
+  applyToPage();
+  toast('✅ Changes saved and applied to the page!');
+}
+
+function applyToPage() {
+  const g = id => { const el = document.getElementById('a-' + id); return el ? el.value : ''; };
+
+  // Phone
+  const ph = g('phone'), phd = g('phone-disp');
+  document.querySelectorAll('[id^="phone"]').forEach(el => {
+    if(el.id === 'phone-nav-num') el.textContent = phd.replace('+91 ','').trim();
+    if(el.id === 'phone-topbar') el.textContent = phd;
+    if(el.id === 'phone-hero') el.textContent = phd.replace('+91 ','').trim();
+  });
+  // Update all tel: links
+  document.querySelectorAll('a[href^="tel:"]').forEach(a => a.href = 'tel:+' + ph);
+  // Update all WhatsApp links
+  const waBase = `https://wa.me/${ph}?text=Hi!%20I%20want%20to%20enroll%20in%20D365%20F%26O%20Training%20at%20AXcelerate%20Power`;
+  document.querySelectorAll('a[href*="wa.me"]').forEach(a => { if(!a.id.startsWith('ci-wa')) a.href = waBase; });
+  document.getElementById('ci-wa-link').href = `https://wa.me/${ph}`;
+  document.getElementById('wa-btn').href = waBase;
+  document.getElementById('ft-wa').href = `https://wa.me/${ph}`;
+
+  // Email
+  const em = g('email');
+  document.querySelectorAll('[id^="ci-email"]').forEach(el => { if(el.tagName === 'A') el.href = 'mailto:' + em; else el.textContent = em; });
+  const ftEmail = document.getElementById('ft-email');
+  if(ftEmail) { ftEmail.href = 'mailto:' + em; ftEmail.textContent = '✉️ ' + em; }
+
+  // Contact info
+  const hrs = document.getElementById('ci-hours'); if(hrs) hrs.textContent = g('hours');
+  const btc = document.getElementById('ci-batch'); if(btc) btc.textContent = g('batch');
+  const ciPh = document.getElementById('ci-phone'); if(ciPh) ciPh.textContent = phd.replace('+91 ','').trim();
+  const ciPlnk = document.getElementById('ci-phone-link'); if(ciPlnk) ciPlnk.href = 'tel:+' + ph;
+  const ftPh = document.getElementById('ft-phone'); if(ftPh) { ftPh.href = 'tel:+' + ph; ftPh.textContent = '📞 ' + phd.replace('+91 ','').trim(); }
+  const ptl = document.getElementById('pricing-tel'); if(ptl) { ptl.href = 'tel:+' + ph; ptl.textContent = phd.replace('+91 ','').trim(); }
+
+  // Formspree
+  const fsid = g('formspree');
+  const cf = document.getElementById('contact-form');
+  if(cf && fsid) cf.action = `https://formspree.io/f/${fsid}`;
+
+  // Pricing
+  const ep = parseInt(g('early')) || 20000;
+  const sp = parseInt(g('std')) || 22000;
+  const save = sp - ep;
+  const epF = '₹' + ep.toLocaleString('en-IN');
+  const spF = '₹' + sp.toLocaleString('en-IN');
+  const svF = '₹' + save.toLocaleString('en-IN');
+  const setTxt = (id, v) => { const el = document.getElementById(id); if(el) el.textContent = v; };
+  setTxt('hero-early-price', epF);
+  setTxt('hero-std-price', spF);
+  setTxt('hero-save-badge', 'Save ' + svF);
+  setTxt('hero-foot-std', spF);
+  setTxt('hero-salary', g('salary'));
+  setTxt('early-price-display', epF);
+  setTxt('std-price-display', spF);
+  setTxt('early-old-price', spF);
+  setTxt('early-save-display', '🎉 Save ' + svF + ' · Limited Time');
+  setTxt('early-btn-price', epF);
+  setTxt('std-btn-price', spF);
+  setTxt('cta-big-price', epF);
+  setTxt('cta-after-price', spF);
+  setTxt('cta-std-price', spF);
+  setTxt('tbl-price', epF.replace('₹','₹') + '–' + spF);
+  const ctaPriceEl = document.getElementById('cta-price'); if(ctaPriceEl) ctaPriceEl.textContent = epF + '.';
+
+  // Stats
+  setTxt('stat-placement', g('stat1'));
+  setTxt('stat-jobs', g('stat2'));
+  setTxt('stat-time', g('stat3'));
+
+  // Seat counter
+  filled = parseInt(g('filled')) || 3;
+  total = parseInt(g('total')) || 5;
+  updateSeats();
+
+  // Hero text
+  setTxt('hero-l1', g('h1'));
+  setTxt('hero-l2', g('h2'));
+  setTxt('hero-l3', 'Is One');
+  // line 3 — keep "Is One" then amber span
+  const l3 = document.getElementById('hero-l3');
+  if(l3) l3.textContent = g('h3');
+  const hd = document.getElementById('hero-desc');
+  if(hd) hd.innerHTML = g('hdesc').replace(/Microsoft Dynamics 365 Finance & Operations/g, '<strong>Microsoft Dynamics 365 Finance &amp; Operations</strong>').replace(/real live D365 environment/g, '<strong>real live D365 environment</strong>').replace(/100% support/g, '<strong>100% support</strong>');
+
+  // Companies
+  const cl = document.getElementById('companies-list');
+  if(cl) {
+    const cos = g('companies').split('\n').map(c => c.trim()).filter(Boolean);
+    cl.innerHTML = cos.map(c => `<div class="company-tag">${c}</div>`).join('');
+  }
+
+  // Ticker
+  for(let i=1;i<=5;i++) {
+    const tel = document.getElementById('t' + i);
+    if(tel) tel.innerHTML = g('t' + i);
+  }
+
+  // Testimonials
+  [[1,2,3]].flat().forEach(n => {
+    setTxt(`t${n}-quote`, g(`t${n}q`));
+    setTxt(`t${n}-name`, g(`t${n}n`));
+    setTxt(`t${n}-role`, g(`t${n}r`));
+    setTxt(`t${n}-sal`, g(`t${n}s`));
+    setTxt(`t${n}-av`, g(`t${n}i`));
+  });
+
+  // Courses
+  setTxt('fin-name', g('fn'));
+  const fd = document.getElementById('fin-desc'); if(fd) fd.textContent = g('fd');
+  setTxt('fin-dur', g('fdur'));
+  setTxt('scm-name', g('sn'));
+  const sd = document.getElementById('scm-desc'); if(sd) sd.textContent = g('sd');
+  setTxt('scm-dur', g('sdur'));
+
+  // FAQs
+  const faqs = getFaqData();
+  if(faqs && faqs.length) {
+    const fl = document.getElementById('faq-list');
+    if(fl) {
+      fl.innerHTML = faqs.map(f => `
+        <div class="fq">
+          <div class="fq-q"><span class="fq-q-text">${f.q}</span><div class="fq-icon">+</div></div>
+          <div class="fq-a"><p class="fq-a-text">${f.a}</p></div>
+        </div>`).join('');
+    }
+  }
+}
+
+/* ── Seat Preview ── */
+function admSeatPrev() {
+  const tot = parseInt(document.getElementById('a-total')?.value) || 5;
+  const fil = parseInt(document.getElementById('a-filled')?.value) || 3;
+  const bar = document.getElementById('adm-seat-bar');
+  const cap = document.getElementById('adm-seat-cap');
+  if(!bar) return;
+  bar.innerHTML = '';
+  for(let i=0;i<tot;i++) {
+    const d = document.createElement('div');
+    d.className = 'spb' + (i < fil ? ' on' : '');
+    bar.appendChild(d);
+  }
+  if(cap) cap.textContent = `${fil} of ${tot} filled · ${tot-fil} remaining`;
+}
+
+/* ── FAQ Editor ── */
+const DEFAULT_FAQS = [
+  {q:"What's included in the ₹20,000 Early Access price?", a:"Everything: Live Microsoft D365 environment access, full course (Finance or SCM Functional), scenario-based live training, recorded sessions, mock interview rounds, complete interview prep kit (resume + LinkedIn + Q&A bank), weekly 1-to-1 mentorship, and 100% placement guidance until your offer letter arrives. No hidden costs."},
+  {q:"What is the difference between ₹20,000 and ₹22,000?", a:"The course content and everything included is identical. ₹20,000 is the Early Access price exclusively for the first 5 students per batch. Once those seats are filled, the price becomes ₹22,000. Both include the live D365 environment."},
+  {q:"Do I need IT or ERP experience to join?", a:"No. Our best-placed students come from pure finance, accounts, logistics, banking, and completely unrelated fields. We start from your foundation. No coding required."},
+  {q:"How is the live D365 environment different from other courses?", a:"Other courses show screenshots or pre-recorded demos. We give you your own login to a real, live Microsoft Dynamics 365 F&O environment where you process actual invoices, run actual reports, and configure actual modules."},
+  {q:"Can I join from outside India?", a:"Yes. The training is 100% online. Students join from UAE, UK, USA, Canada, Australia and across India. Live sessions are online and full recordings are provided for any time zone."},
+  {q:"What does 100% Placement Support mean?", a:"We work alongside you until you receive your offer letter. We build your D365 resume, optimise your LinkedIn, share live job openings from our recruiter network the moment they appear, and debrief you after every interview."},
+];
+
+function getFaqData() {
+  const saved = localStorage.getItem('axadm_faqs');
+  return saved ? JSON.parse(saved) : DEFAULT_FAQS;
+}
+
+function collectFaqs() {
+  const qs = document.querySelectorAll('.afaq-q');
+  const as = document.querySelectorAll('.afaq-a');
+  const out = [];
+  qs.forEach((q,i) => out.push({q:q.value, a:as[i]?.value||''}));
+  return out;
+}
+
+function renderFaqEditor() {
+  const cont = document.getElementById('ap-faq-inner');
+  if(!cont) return;
+  const faqs = getFaqData();
+  cont.innerHTML = '';
+  faqs.forEach((f,i) => {
+    const d = document.createElement('div');
+    d.className = 'ac';
+    d.style.marginBottom = '14px';
+    d.innerHTML = `
+      <div class="ac-hd">
+        <span class="ac-ic">❓</span>
+        <div class="ac-nm">FAQ ${i+1}</div>
+        <button onclick="removeFaq(${i})" style="margin-left:auto;padding:4px 12px;border-radius:6px;border:1px solid #fecaca;background:white;color:#dc2626;font-size:.78rem;font-weight:600;cursor:pointer">Remove</button>
+      </div>
+      <div class="ac-bd">
+        <div class="ag"><label class="ag lbl">Question</label><input class="ai afaq-q" value="${f.q.replace(/"/g,'&quot;')}"></div>
+        <div class="ag"><label class="ag lbl">Answer</label><textarea class="ata afaq-a">${f.a}</textarea></div>
+      </div>`;
+    cont.appendChild(d);
+  });
+  const addBtn = document.createElement('button');
+  addBtn.className = 'btn-asave';
+  addBtn.style.cssText = 'background:transparent;border:1.5px dashed #cbd5e8;color:#1156f5;width:100%;justify-content:center;margin-top:4px';
+  addBtn.textContent = '+ Add New FAQ';
+  addBtn.onclick = addFaq;
+  cont.appendChild(addBtn);
+}
+
+function removeFaq(i) {
+  const f = collectFaqs(); f.splice(i,1);
+  localStorage.setItem('axadm_faqs', JSON.stringify(f));
+  renderFaqEditor();
+}
+
+function addFaq() {
+  const f = collectFaqs();
+  f.push({q:'New Question', a:'Answer goes here...'});
+  localStorage.setItem('axadm_faqs', JSON.stringify(f));
+  renderFaqEditor();
+}
+
+/* ── Password Change ── */
+function changePwd() {
+  const cur = document.getElementById('a-cur').value;
+  const nw = document.getElementById('a-new').value;
+  const cf = document.getElementById('a-cnf').value;
+  if(cur !== getPwd()) { toast('❌ Current password incorrect','error'); return; }
+  if(nw.length < 5) { toast('❌ New password must be at least 5 characters','error'); return; }
+  if(nw !== cf) { toast('❌ Passwords do not match','error'); return; }
+  localStorage.setItem('ax_pwd', nw);
+  document.getElementById('a-cur').value = '';
+  document.getElementById('a-new').value = '';
+  document.getElementById('a-cnf').value = '';
+  toast('🔐 Password changed successfully!');
+}
+
+/* ── Toast ── */
+function toast(msg, type='success') {
+  const t = document.getElementById('adm-toast');
+  t.textContent = msg;
+  t.style.background = type === 'error' ? '#dc2626' : '#060e24';
+  t.classList.add('show');
+  setTimeout(() => t.classList.remove('show'), 3200);
+}
+
+/* ── On page load — apply saved settings ── */
+window.addEventListener('load', () => {
+  const hasData = AKEYS.some(k => localStorage.getItem('axadm_' + k) !== null);
+  if(hasData) {
+    // Load fields into admin (even if closed) then apply
+    AKEYS.forEach(k => {
+      const saved = localStorage.getItem('axadm_' + k);
+      const el
